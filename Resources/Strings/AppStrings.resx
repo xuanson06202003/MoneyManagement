@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>Quản lý chi tiêu</value></data>
+  <data name="TabOverview" xml:space="preserve"><value>Tổng quan</value></data>
+  <data name="TabLedger" xml:space="preserve"><value>Thu chi</value></data>
+  <data name="TabBills" xml:space="preserve"><value>Hóa đơn</value></data>
+  <data name="Settings" xml:space="preserve"><value>Cài đặt</value></data>
+  <data name="SelectedOption" xml:space="preserve"><value>{0}, đang chọn</value></data>
+  <data name="LedgerLoadError" xml:space="preserve"><value>Sổ thu chi gặp lỗi khi mở. Hãy khởi động lại ứng dụng để thử lại.</value></data>
+  <data name="MonthBadge" xml:space="preserve"><value>THÁNG {0:%M}  /  {0:yyyy}</value></data>
+  <data name="OverviewHeading" xml:space="preserve"><value>Quản lý tiền theo cách của bạn.</value></data>
+  <data name="OverviewSubtitle" xml:space="preserve"><value>Nhìn rõ dòng tiền. Dành dư cho điều bạn thích.</value></data>
+  <data name="Income" xml:space="preserve"><value>Tiền vào</value></data>
+  <data name="Expenses" xml:space="preserve"><value>Tiền ra</value></data>
+  <data name="EntryIncome" xml:space="preserve"><value>Thu</value></data>
+  <data name="EntryExpense" xml:space="preserve"><value>Chi</value></data>
+  <data name="UpcomingBills" xml:space="preserve"><value>Hóa đơn sắp tới</value></data>
+  <data name="ViewSchedule" xml:space="preserve"><value>Xem lịch</value></data>
+  <data name="NoBills" xml:space="preserve"><value>Bạn chưa có hóa đơn</value></data>
+  <data name="AddBillExamples" xml:space="preserve"><value>Thêm tiền nhà, gói đăng ký hoặc khoản trả theo kỳ.</value></data>
+  <data name="AddBill" xml:space="preserve"><value>Thêm hóa đơn</value></data>
+  <data name="AddEntry" xml:space="preserve"><value>Ghi giao dịch</value></data>
+  <data name="MonthlyNet" xml:space="preserve"><value>Dư thu chi tháng này</value></data>
+  <data name="NetExplainer" xml:space="preserve"><value>Thu nhập trừ chi tiêu</value></data>
+  <data name="MonthlyLimit" xml:space="preserve"><value>Hạn mức tháng</value></data>
+  <data name="Edit" xml:space="preserve"><value>Chỉnh</value></data>
+  <data name="SetLimitShort" xml:space="preserve"><value>Đặt ngay</value></data>
+  <data name="SetLimitHint" xml:space="preserve"><value>Đặt mức chi của bạn để xem hôm nay còn có thể chi bao nhiêu.</value></data>
+  <data name="OverBudget" xml:space="preserve"><value>Vượt hạn mức {0}</value></data>
+  <data name="BudgetUsed" xml:space="preserve"><value>Đã dùng hết hạn mức</value></data>
+  <data name="BudgetWarning" xml:space="preserve"><value>Đã dùng ít nhất 80% hạn mức</value></data>
+  <data name="BudgetRemaining" xml:space="preserve"><value>Còn {0} trong hạn mức</value></data>
+  <data name="BudgetDailyDetail" xml:space="preserve"><value>Chia phần còn lại cho {0} ngày, tính cả hôm nay.</value></data>
+  <data name="BudgetLastDayDetail" xml:space="preserve"><value>Hôm nay là ngày cuối tháng.</value></data>
+  <data name="BillShortfall" xml:space="preserve"><value>Tính cả hóa đơn chưa trả, bạn sẽ thiếu {0} so với hạn mức.</value></data>
+  <data name="BillReserve" xml:space="preserve"><value>Đã chừa {0} cho các kỳ hóa đơn chưa trả.</value></data>
+  <data name="DailyAllowance" xml:space="preserve"><value>Có thể chi mỗi ngày</value></data>
+  <data name="MonthHeading" xml:space="preserve"><value>Tháng {0:%M}, {0:yyyy}</value></data>
+  <data name="PreviousMonth" xml:space="preserve"><value>Tháng trước</value></data>
+  <data name="NextMonth" xml:space="preserve"><value>Tháng sau</value></data>
+  <data name="AllEntries" xml:space="preserve"><value>Tất cả</value></data>
+  <data name="NoEntriesThisMonth" xml:space="preserve"><value>Chưa có giao dịch trong tháng đã chọn.</value></data>
+  <data name="Today" xml:space="preserve"><value>Hôm nay</value></data>
+  <data name="LedgerHeading" xml:space="preserve"><value>Sổ thu chi</value></data>
+  <data name="NewEntry" xml:space="preserve"><value>Ghi mới</value></data>
+  <data name="EditEntryAccessibility" xml:space="preserve"><value>{0}, {1}. Chỉnh giao dịch</value></data>
+  <data name="BillSchedule" xml:space="preserve"><value>Lịch hóa đơn</value></data>
+  <data name="EmptyBillSchedule" xml:space="preserve"><value>Lịch còn trống</value></data>
+  <data name="EmptyBillScheduleHint" xml:space="preserve"><value>Thêm ngày đến hạn đầu tiên. Ứng dụng sẽ tính các kỳ tiếp theo theo tuần, tháng, năm hoặc số ngày bạn đặt.</value></data>
+  <data name="Overdue" xml:space="preserve"><value>Quá hạn</value></data>
+  <data name="DueToday" xml:space="preserve"><value>Đến hạn hôm nay</value></data>
+  <data name="Upcoming" xml:space="preserve"><value>Sắp tới</value></data>
+  <data name="Add" xml:space="preserve"><value>Thêm</value></data>
+  <data name="OpenBillAccessibility" xml:space="preserve"><value>{0}, {1}, {2}. Mở hóa đơn</value></data>
+  <data name="Weekly" xml:space="preserve"><value>Mỗi tuần</value></data>
+  <data name="Monthly" xml:space="preserve"><value>Mỗi tháng</value></data>
+  <data name="Yearly" xml:space="preserve"><value>Mỗi năm</value></data>
+  <data name="EveryDays" xml:space="preserve"><value>Mỗi {0} ngày</value></data>
+  <data name="EveryDay" xml:space="preserve"><value>Mỗi ngày</value></data>
+  <data name="CustomDays" xml:space="preserve"><value>Mỗi vài ngày</value></data>
+  <data name="Language" xml:space="preserve"><value>Ngôn ngữ</value></data>
+  <data name="Currency" xml:space="preserve"><value>Đơn vị tiền</value></data>
+  <data name="CurrencyNameVND" xml:space="preserve"><value>Đồng Việt Nam</value></data>
+  <data name="CurrencyNameUSD" xml:space="preserve"><value>Đô la Mỹ</value></data>
+  <data name="CurrencyNameAUD" xml:space="preserve"><value>Đô la Úc</value></data>
+  <data name="CurrencyNameCAD" xml:space="preserve"><value>Đô la Canada</value></data>
+  <data name="CurrencyNameSGD" xml:space="preserve"><value>Đô la Singapore</value></data>
+  <data name="CurrencyNameGBP" xml:space="preserve"><value>Bảng Anh</value></data>
+  <data name="CurrencyNameEUR" xml:space="preserve"><value>Euro</value></data>
+  <data name="CurrencyNameKRW" xml:space="preserve"><value>Won Hàn Quốc</value></data>
+  <data name="CurrencyNameJPY" xml:space="preserve"><value>Yên Nhật</value></data>
+  <data name="CurrencyNameTWD" xml:space="preserve"><value>Đài tệ</value></data>
+  <data name="CurrencyNameCNY" xml:space="preserve"><value>Nhân dân tệ</value></data>
+  <data name="CurrencyLocked" xml:space="preserve"><value>Đơn vị tiền được cố định sau khi có dữ liệu tài chính.</value></data>
+  <data name="Choose" xml:space="preserve"><value>Chọn</value></data>
+  <data name="AmountPerMonth" xml:space="preserve"><value>{0} mỗi tháng</value></data>
+  <data name="NoLimit" xml:space="preserve"><value>Chưa đặt hạn mức</value></data>
+  <data name="Budget" xml:space="preserve"><value>Ngân sách</value></data>
+  <data name="Set" xml:space="preserve"><value>Đặt</value></data>
+  <data name="LocalLedger" xml:space="preserve"><value>Sổ thu chi được lưu trên thiết bị.</value></data>
+  <data name="ReminderTime" xml:space="preserve"><value>Giờ nhắc</value></data>
+  <data name="DailyReminderOff" xml:space="preserve"><value>Đã tắt nhắc hằng ngày.</value></data>
+  <data name="NotificationsDisabled" xml:space="preserve"><value>Thông báo đang tắt trên thiết bị này.</value></data>
+  <data name="RemindersUnavailable" xml:space="preserve"><value>Thiết bị này chưa lên lịch được lời nhắc.</value></data>
+  <data name="ReminderScheduled" xml:space="preserve"><value>Nhắc hằng ngày lúc {0:HH:mm}.</value></data>
+  <data name="ReminderChecking" xml:space="preserve"><value>Đang kiểm tra lịch nhắc…</value></data>
+  <data name="EnableNotifications" xml:space="preserve"><value>Bật thông báo</value></data>
+  <data name="EnableNotificationsHint" xml:space="preserve"><value>Bật thông báo cho ứng dụng để nhận lời nhắc.</value></data>
+  <data name="OpenSettings" xml:space="preserve"><value>Mở cài đặt</value></data>
+  <data name="ScheduleFailed" xml:space="preserve"><value>Chưa lên lịch được</value></data>
+  <data name="ScheduleFailedHint" xml:space="preserve"><value>Thiết bị này chưa hỗ trợ hoặc chưa lên lịch được lời nhắc.</value></data>
+  <data name="EntryExample" xml:space="preserve"><value>Ví dụ Cà phê, lương part-time</value></data>
+  <data name="EntryType" xml:space="preserve"><value>Loại giao dịch</value></data>
+  <data name="EntryName" xml:space="preserve"><value>Tên giao dịch (tùy chọn)</value></data>
+  <data name="Category" xml:space="preserve"><value>Danh mục</value></data>
+  <data name="EntryDate" xml:space="preserve"><value>Ngày giao dịch</value></data>
+  <data name="LinkedBillEntry" xml:space="preserve"><value>Khoản chi cho kỳ hóa đơn ngày {0:dd/MM/yyyy}.</value></data>
+  <data name="EditEntry" xml:space="preserve"><value>Chỉnh giao dịch</value></data>
+  <data name="SaveEntry" xml:space="preserve"><value>Lưu giao dịch</value></data>
+  <data name="EntryInvalid" xml:space="preserve"><value>Nhập số tiền hợp lệ, danh mục và ngày giao dịch.</value></data>
+  <data name="DeleteEntryPrompt" xml:space="preserve"><value>Xóa giao dịch “{0}” khỏi sổ thu chi?</value></data>
+  <data name="DeleteBillEntryPrompt" xml:space="preserve"><value>Xóa khoản chi “{0}”? Kỳ hóa đơn sẽ trở lại lịch nếu vẫn thuộc chu kỳ hiện tại.</value></data>
+  <data name="DeleteEntry" xml:space="preserve"><value>Xóa giao dịch</value></data>
+  <data name="Keep" xml:space="preserve"><value>Giữ lại</value></data>
+  <data name="BillExample" xml:space="preserve"><value>Ví dụ Tiền nhà, Netflix</value></data>
+  <data name="DaysExample" xml:space="preserve"><value>Ví dụ 10</value></data>
+  <data name="DaysBetweenBills" xml:space="preserve"><value>Số ngày giữa hai kỳ</value></data>
+  <data name="DaysHint" xml:space="preserve"><value>Nhập từ 1 đến 365 ngày.</value></data>
+  <data name="BillName" xml:space="preserve"><value>Tên hóa đơn</value></data>
+  <data name="FirstDueDate" xml:space="preserve"><value>Ngày đến hạn đầu tiên</value></data>
+  <data name="NextDueDate" xml:space="preserve"><value>Ngày đến hạn tiếp theo</value></data>
+  <data name="Repeat" xml:space="preserve"><value>Lặp lại</value></data>
+  <data name="EditBill" xml:space="preserve"><value>Chỉnh hóa đơn</value></data>
+  <data name="SaveBill" xml:space="preserve"><value>Lưu hóa đơn</value></data>
+  <data name="BillInvalid" xml:space="preserve"><value>Nhập tên, số tiền hợp lệ và ngày đến hạn.</value></data>
+  <data name="DaysInvalid" xml:space="preserve"><value>Chu kỳ tùy chỉnh cần từ 1 đến 365 ngày.</value></data>
+  <data name="MarkPaid" xml:space="preserve"><value>Ghi nhận đã trả</value></data>
+  <data name="SkipOccurrence" xml:space="preserve"><value>Bỏ qua kỳ này</value></data>
+  <data name="ConfirmPaid" xml:space="preserve"><value>Ghi {0} vào chi tiêu hôm nay và chuyển sang kỳ tiếp theo?</value></data>
+  <data name="ConfirmSkip" xml:space="preserve"><value>Bỏ qua kỳ ngày {0:dd/MM/yyyy} và chuyển sang kỳ tiếp theo?</value></data>
+  <data name="RecordPayment" xml:space="preserve"><value>Ghi nhận</value></data>
+  <data name="ConfirmSkipButton" xml:space="preserve"><value>Bỏ qua kỳ</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Hủy</value></data>
+  <data name="DeleteBill" xml:space="preserve"><value>Xóa hóa đơn</value></data>
+  <data name="DeleteBillPrompt" xml:space="preserve"><value>Dừng theo dõi các kỳ tiếp theo của “{0}”?</value></data>
+  <data name="MonthlySpendingLimit" xml:space="preserve"><value>Hạn mức chi mỗi tháng</value></data>
+  <data name="DailyBudgetReminder" xml:space="preserve"><value>Nhắc kiểm tra hạn mức mỗi ngày</value></data>
+  <data name="SetMonthlyLimit" xml:space="preserve"><value>Đặt hạn mức tháng</value></data>
+  <data name="SaveLimit" xml:space="preserve"><value>Lưu hạn mức</value></data>
+  <data name="LimitInvalid" xml:space="preserve"><value>Nhập hạn mức lớn hơn 0, theo đúng đơn vị tiền.</value></data>
+  <data name="DeleteLimit" xml:space="preserve"><value>Xóa hạn mức</value></data>
+  <data name="DeleteLimitPrompt" xml:space="preserve"><value>Xóa hạn mức tháng và tắt nhắc hằng ngày?</value></data>
+  <data name="SaveErrorTitle" xml:space="preserve"><value>Chưa lưu được</value></data>
+  <data name="SaveErrorHint" xml:space="preserve"><value>Hãy kiểm tra bộ nhớ rồi thử lại.</value></data>
+  <data name="WholeAmountExample" xml:space="preserve"><value>Ví dụ 150</value></data>
+  <data name="DecimalAmountExample" xml:space="preserve"><value>Ví dụ 25,50</value></data>
+  <data name="Amount" xml:space="preserve"><value>Số tiền</value></data>
+  <data name="AmountShortcutsHint" xml:space="preserve"><value>K = nghìn · M = triệu</value></data>
+  <data name="AmountShortcutValue" xml:space="preserve"><value>Sẽ lưu {0}</value></data>
+  <data name="AmountUnitUnits" xml:space="preserve"><value>Đơn vị, nhân một</value></data>
+  <data name="AmountUnitThousands" xml:space="preserve"><value>Nghìn, k</value></data>
+  <data name="AmountUnitMillions" xml:space="preserve"><value>Triệu, tr</value></data>
+  <data name="Close" xml:space="preserve"><value>Đóng</value></data>
+  <data name="Delete" xml:space="preserve"><value>Xóa</value></data>
+  <data name="CategoryFood" xml:space="preserve"><value>Ăn uống</value></data>
+  <data name="CategoryTransport" xml:space="preserve"><value>Đi lại</value></data>
+  <data name="CategoryShopping" xml:space="preserve"><value>Mua sắm</value></data>
+  <data name="CategoryEntertainment" xml:space="preserve"><value>Giải trí</value></data>
+  <data name="CategoryEducation" xml:space="preserve"><value>Học tập</value></data>
+  <data name="CategoryHousing" xml:space="preserve"><value>Nhà ở</value></data>
+  <data name="CategoryHealth" xml:space="preserve"><value>Sức khỏe</value></data>
+  <data name="CategoryOther" xml:space="preserve"><value>Khác</value></data>
+  <data name="CategorySalary" xml:space="preserve"><value>Lương</value></data>
+  <data name="CategorySideWork" xml:space="preserve"><value>Làm thêm</value></data>
+  <data name="CategoryGifts" xml:space="preserve"><value>Quà tặng</value></data>
+  <data name="CategoryBills" xml:space="preserve"><value>Hóa đơn</value></data>
+  <data name="BudgetNotificationTitle" xml:space="preserve"><value>Đến giờ xem hạn mức</value></data>
+  <data name="BudgetNotificationBody" xml:space="preserve"><value>Mở ứng dụng để xem đã chi bao nhiêu và còn bao nhiêu cho hôm nay.</value></data>
+  <data name="NotificationChannel" xml:space="preserve"><value>Lời nhắc hằng ngày</value></data>
+  <data name="SavingsGoal" xml:space="preserve"><value>Mục tiêu tiết kiệm</value></data>
+  <data name="SetSavingsGoalShort" xml:space="preserve"><value>Đặt mục tiêu</value></data>
+  <data name="SetSavingsGoal" xml:space="preserve"><value>Đặt mục tiêu tiết kiệm</value></data>
+  <data name="EditSavingsGoal" xml:space="preserve"><value>Chỉnh mục tiêu tiết kiệm</value></data>
+  <data name="SaveSavingsGoal" xml:space="preserve"><value>Lưu mục tiêu</value></data>
+  <data name="SavingsGoalIntro" xml:space="preserve"><value>Đặt số tiền bạn muốn tiết kiệm để xem cách chia nhỏ mục tiêu.</value></data>
+  <data name="SavingsGoalProgress" xml:space="preserve"><value>Đã dành {0} / {1}</value></data>
+  <data name="SavingsGoalDate" xml:space="preserve"><value>Ngày muốn đạt · {0}</value></data>
+  <data name="SavingsGoalRemaining" xml:space="preserve"><value>Còn cần dành {0}</value></data>
+  <data name="SavingsGoalReached" xml:space="preserve"><value>Bạn đã đạt mục tiêu tiết kiệm!</value></data>
+  <data name="SavingsGoalOverdue" xml:space="preserve"><value>Ngày mục tiêu đã qua. Chọn ngày mới để tính lại số tiền cần dành.</value></data>
+  <data name="SavingsGoalExample" xml:space="preserve"><value>Thử chia thành {1} lần, mỗi lần {0}.</value></data>
+  <data name="SavingsGoalOnePayment" xml:space="preserve"><value>Dành {0} chậm nhất vào ngày mục tiêu.</value></data>
+  <data name="SavingsGoalWeekly" xml:space="preserve"><value>Dành khoảng {0} mỗi tuần trong {1} tuần, bắt đầu từ hôm nay.</value></data>
+  <data name="SavingsGoalAction" xml:space="preserve"><value>Khi nhận thu nhập, hãy dành riêng khoản tiết kiệm và cập nhật số đã dành.</value></data>
+  <data name="SavingsGoalTarget" xml:space="preserve"><value>Số tiền mục tiêu</value></data>
+  <data name="SavingsGoalSaved" xml:space="preserve"><value>Số tiền đã dành</value></data>
+  <data name="SavingsGoalSavedHint" xml:space="preserve"><value>Để trống nếu bạn bắt đầu từ 0.</value></data>
+  <data name="SavingsGoalAddDate" xml:space="preserve"><value>Thêm ngày muốn đạt</value></data>
+  <data name="SavingsGoalDateLabel" xml:space="preserve"><value>Ngày muốn đạt</value></data>
+  <data name="SavingsGoalTargetInvalid" xml:space="preserve"><value>Nhập số tiền mục tiêu lớn hơn 0.</value></data>
+  <data name="SavingsGoalSavedInvalid" xml:space="preserve"><value>Nhập số tiền đã dành hợp lệ hoặc để trống.</value></data>
+  <data name="SavingsGoalDateInvalid" xml:space="preserve"><value>Chọn ngày mục tiêu từ hôm nay trở đi.</value></data>
+  <data name="DeleteSavingsGoal" xml:space="preserve"><value>Xóa mục tiêu tiết kiệm</value></data>
+  <data name="DeleteSavingsGoalPrompt" xml:space="preserve"><value>Xóa mục tiêu và số tiền bạn đã ghi nhận cho mục tiêu này?</value></data>
+  <data name="OpenEntryListAccessibility" xml:space="preserve"><value>{0}, {1}. Xem giao dịch</value></data>
+  <data name="LedgerFilters" xml:space="preserve"><value>Bộ lọc</value></data>
+  <data name="SpendingAnalysis" xml:space="preserve"><value>Phân tích chi tiêu</value></data>
+  <data name="ClearFilters" xml:space="preserve"><value>Xóa lọc</value></data>
+  <data name="TotalIncome" xml:space="preserve"><value>Tổng thu</value></data>
+  <data name="TotalSpending" xml:space="preserve"><value>Tổng chi</value></data>
+  <data name="AllCategories" xml:space="preserve"><value>Mọi danh mục</value></data>
+  <data name="FilterRangeHint" xml:space="preserve"><value>Kéo hai đầu thanh để chọn khoảng. Chạm vào số tiền để nhập chính xác.</value></data>
+  <data name="MinimumAmount" xml:space="preserve"><value>Từ số tiền</value></data>
+  <data name="MaximumAmount" xml:space="preserve"><value>Đến số tiền</value></data>
+  <data name="ApplyFilters" xml:space="preserve"><value>Áp dụng</value></data>
+  <data name="FilterAmountInvalid" xml:space="preserve"><value>Nhập số tiền hợp lệ theo đơn vị tiền của bạn.</value></data>
+  <data name="FilteredAmountRange" xml:space="preserve"><value>Từ {0} đến {1}</value></data>
+  <data name="FilteredMinimum" xml:space="preserve"><value>Từ {0}</value></data>
+  <data name="FilteredMaximum" xml:space="preserve"><value>Đến {0}</value></data>
+  <data name="NoMatchingEntries" xml:space="preserve"><value>Chưa có giao dịch phù hợp với bộ lọc này.</value></data>
+  <data name="NoMatchingExpenses" xml:space="preserve"><value>Chưa có khoản chi phù hợp với bộ lọc này.</value></data>
+  <data name="NoExpensesThisMonth" xml:space="preserve"><value>Chưa có khoản chi trong tháng đã chọn.</value></data>
+  <data name="CategoryGroceries" xml:space="preserve"><value>Đi chợ</value></data>
+  <data name="CategoryTravel" xml:space="preserve"><value>Du lịch</value></data>
+  <data name="AmountRange" xml:space="preserve"><value>Khoảng số tiền</value></data>
+  <data name="AmountBoundAccessibility" xml:space="preserve"><value>{0}, {1}. Chạm để nhập số chính xác.</value></data>
+  <data name="CategoryRent" xml:space="preserve"><value>Thuê nhà</value></data>
+  <data name="CategoryMortgage" xml:space="preserve"><value>Trả góp nhà</value></data>
+  <data name="CategoryFuel" xml:space="preserve"><value>Xăng xe</value></data>
+  <data name="CategorySubscriptions" xml:space="preserve"><value>Gói đăng ký</value></data>
+  <data name="CategoryUtilities" xml:space="preserve"><value>Điện nước và internet</value></data>
+  <data name="SpendingRent" xml:space="preserve"><value>Chi phí nhà ở</value></data>
+  <data name="SpendingLiving" xml:space="preserve"><value>Chi phí sinh hoạt</value></data>
+  <data name="SpendingLifestyle" xml:space="preserve"><value>Phong cách sống</value></data>
+  <data name="SpendingTransport" xml:space="preserve"><value>Di chuyển</value></data>
+  <data name="SpendingUtilities" xml:space="preserve"><value>Tiện ích và hóa đơn</value></data>
+  <data name="SpendingHealthEducation" xml:space="preserve"><value>Sức khỏe và học tập</value></data>
+  <data name="SpendingOther" xml:space="preserve"><value>Chi phí khác</value></data>
+  <data name="ChartTotal" xml:space="preserve"><value>Tổng hiển thị</value></data>
+  <data name="ChartEmptySelection" xml:space="preserve"><value>Hãy bật một nhóm hoặc danh mục con có khoản chi để xem biểu đồ.</value></data>
+  <data name="ChartGroupAccessibility" xml:space="preserve"><value>{0}, {1}, {2}. Mở hoặc thu gọn danh mục con.</value></data>
+  <data name="CustomizeChart" xml:space="preserve"><value>Tùy chỉnh biểu đồ</value></data>
+  <data name="ChartCustomizeHint" xml:space="preserve"><value>Bật nhóm và các mục con bạn muốn tính. Bấm tên nhóm để chỉnh.</value></data>
+  <data name="ChartInclude" xml:space="preserve"><value>Tính {0} vào biểu đồ</value></data>
+  <data name="ChartNameHint" xml:space="preserve"><value>Nhập tên bạn muốn hiển thị.</value></data>
+  <data name="ChartNameInvalid" xml:space="preserve"><value>Nhập tên khác với các mục hiện có.</value></data>
+  <data name="AddChartGroup" xml:space="preserve"><value>Thêm nhóm</value></data>
+  <data name="RenameChartGroup" xml:space="preserve"><value>Đổi tên nhóm</value></data>
+  <data name="AddChartCategory" xml:space="preserve"><value>Thêm mục con</value></data>
+  <data name="MoveChartCategory" xml:space="preserve"><value>Chuyển</value></data>
+  <data name="SaveChart" xml:space="preserve"><value>Lưu</value></data>
+  <data name="SyncAccount" xml:space="preserve"><value>Đồng bộ sổ</value></data>
+  <data name="SyncUsername" xml:space="preserve"><value>Tên đăng nhập</value></data>
+  <data name="SyncPassword" xml:space="preserve"><value>Mật khẩu</value></data>
+  <data name="SyncSignIn" xml:space="preserve"><value>Đăng nhập</value></data>
+  <data name="SyncRegister" xml:space="preserve"><value>Tạo tài khoản</value></data>
+  <data name="SyncRegisterHint" xml:space="preserve"><value>Tên đăng nhập có 3–32 chữ cái không dấu, số hoặc dấu gạch dưới. Mật khẩu có ít nhất 15 ký tự.</value></data>
+  <data name="SyncCredentialsInvalid" xml:space="preserve"><value>Kiểm tra tên đăng nhập và mật khẩu rồi thử lại.</value></data>
+  <data name="SyncUsernameUsed" xml:space="preserve"><value>Tên đăng nhập này đã được sử dụng.</value></data>
+  <data name="SyncAccountMismatch" xml:space="preserve"><value>Hãy đăng xuất trước khi chuyển sang tài khoản khác.</value></data>
+  <data name="SyncNow" xml:space="preserve"><value>Đồng bộ ngay</value></data>
+  <data name="SyncComplete" xml:space="preserve"><value>Đã đồng bộ sổ thu chi.</value></data>
+  <data name="SyncPending" xml:space="preserve"><value>Có thay đổi đã lưu trên thiết bị đang chờ đồng bộ.</value></data>
+  <data name="SyncExpired" xml:space="preserve"><value>Hãy đăng nhập lại để tiếp tục đồng bộ.</value></data>
+  <data name="SyncRateLimited" xml:space="preserve"><value>Bạn đã thử quá nhiều lần. Hãy đợi một phút rồi thử lại.</value></data>
+  <data name="SyncFailed" xml:space="preserve"><value>Chưa thể hoàn tất thao tác. Hãy kiểm tra kết nối rồi thử lại.</value></data>
+  <data name="SyncCopyDevice" xml:space="preserve"><value>Chép sổ trên máy</value></data>
+  <data name="SyncCopyHint" xml:space="preserve"><value>Chép sổ dùng khi chưa đăng nhập vào tài khoản này. App giữ lại bản gốc trên máy.</value></data>
+  <data name="SyncDeviceEmpty" xml:space="preserve"><value>Sổ dùng khi chưa đăng nhập đang trống.</value></data>
+  <data name="SyncConflict" xml:space="preserve"><value>Sổ trên máy và trên máy chủ khác nhau.</value></data>
+  <data name="SyncUseDevice" xml:space="preserve"><value>Dùng bản trên máy</value></data>
+  <data name="SyncUseServer" xml:space="preserve"><value>Dùng bản máy chủ</value></data>
+  <data name="SyncReplaceServer" xml:space="preserve"><value>Bản trên máy sẽ thay thế sổ hiện có trên máy chủ.</value></data>
+  <data name="SyncReplaceDevice" xml:space="preserve"><value>Bản máy chủ sẽ thay thế sổ và các thay đổi chưa đồng bộ trên máy này.</value></data>
+  <data name="SyncSignOut" xml:space="preserve"><value>Đăng xuất</value></data>
+  <data name="SyncSignOutHint" xml:space="preserve"><value>Các thay đổi chưa đồng bộ vẫn ở trên máy này. Bạn có thể đăng nhập lại để đồng bộ sau.</value></data>
+  <data name="SyncDeleteAccount" xml:space="preserve"><value>Xóa tài khoản</value></data>
+  <data name="SyncDeleteHint" xml:space="preserve"><value>Thao tác này xóa vĩnh viễn tài khoản và sổ đã đồng bộ. Nhập mật khẩu để xác nhận.</value></data>
+  <data name="SyncDeleted" xml:space="preserve"><value>Đã xóa tài khoản và sổ đã đồng bộ.</value></data>
+  <data name="ProfileTitle" xml:space="preserve"><value>Thông tin tùy chọn</value></data>
+  <data name="ProfilePurpose" xml:space="preserve"><value>Bạn có thể bỏ qua cả hai mục. Thông tin được dùng để tổng hợp chi tiêu theo quý theo khu vực và nhóm tuổi.</value></data>
+  <data name="ProfileAgeBand" xml:space="preserve"><value>Nhóm tuổi</value></data>
+  <data name="ProfileProvince" xml:space="preserve"><value>Tỉnh/thành đang sinh sống tại Việt Nam</value></data>
+  <data name="ProfileNoAnswer" xml:space="preserve"><value>Không khai báo</value></data>
+  <data name="ProfileUnder18" xml:space="preserve"><value>Dưới 18</value></data>
+  <data name="ProfileContinue" xml:space="preserve"><value>Lưu và tiếp tục</value></data>
+  <data name="ProfileSave" xml:space="preserve"><value>Lưu thông tin</value></data>
+  <data name="ProfileSkip" xml:space="preserve"><value>Bỏ qua</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>Đã lưu thông tin tùy chọn.</value></data>
+  <data name="PeriodReports" xml:space="preserve"><value>Báo cáo quý và năm</value></data>
+  <data name="ReportQuarter" xml:space="preserve"><value>Theo quý</value></data>
+  <data name="ReportYear" xml:space="preserve"><value>Theo năm</value></data>
+  <data name="ReportPeriod" xml:space="preserve"><value>Kỳ báo cáo</value></data>
+  <data name="ReportQuarterTitle" xml:space="preserve"><value>Quý {0} · {1}</value></data>
+  <data name="ReportPrevious" xml:space="preserve"><value>Kỳ trước</value></data>
+  <data name="ReportNext" xml:space="preserve"><value>Kỳ sau</value></data>
+  <data name="ReportNet" xml:space="preserve"><value>Chênh lệch thu chi</value></data>
+  <data name="ReportTopExpense" xml:space="preserve"><value>Khoản chi lớn nhất theo nhóm</value></data>
+  <data name="ReportGoals" xml:space="preserve"><value>Mục tiêu trong kỳ</value></data>
+  <data name="ReportIncomeGoal" xml:space="preserve"><value>Mục tiêu thu</value></data>
+  <data name="ReportExpenseGoal" xml:space="preserve"><value>Giới hạn chi</value></data>
+  <data name="ReportIncomeDifference" xml:space="preserve"><value>Thu thực tế trừ mục tiêu</value></data>
+  <data name="ReportExpenseDifference" xml:space="preserve"><value>Chi thực tế trừ giới hạn</value></data>
+  <data name="ReportGoalHint" xml:space="preserve"><value>Để trống mục bạn không muốn đặt hoặc muốn xóa.</value></data>
+  <data name="ReportGoalInvalid" xml:space="preserve"><value>Nhập số tiền hợp lệ hoặc để trống.</value></data>
+  <data name="ReportCompare" xml:space="preserve"><value>So sánh với cộng đồng</value></data>
+  <data name="ReportSharingHint" xml:space="preserve"><value>Bạn có thể cho phép dùng các giao dịch đã đồng bộ để tính số liệu tổng hợp. Báo cáo cộng đồng chỉ hiện số liệu theo nhóm cùng tiền tệ. Tùy chọn có hiệu lực sau khi đồng bộ.</value></data>
+  <data name="ReportOptIn" xml:space="preserve"><value>Cho phép đóng góp số liệu</value></data>
+  <data name="ReportOptOut" xml:space="preserve"><value>Ngừng đóng góp số liệu</value></data>
+  <data name="ReportLoading" xml:space="preserve"><value>Đang tải số liệu cộng đồng…</value></data>
+  <data name="ReportNotEnoughData" xml:space="preserve"><value>Chưa đủ tài khoản tham gia có giao dịch trong kỳ với loại tiền này.</value></data>
+  <data name="ReportSample" xml:space="preserve"><value>{0} tài khoản tham gia có giao dịch trong kỳ · {1}</value></data>
+  <data name="ReportYou" xml:space="preserve"><value>Của bạn</value></data>
+  <data name="ReportMean" xml:space="preserve"><value>Trung bình mỗi tài khoản</value></data>
+  <data name="ReportMedian" xml:space="preserve"><value>Trung vị</value></data>
+  <data name="ReportCommonIncome" xml:space="preserve"><value>Nguồn thu phổ biến nhất · {0}</value></data>
+  <data name="ReportCommonExpense" xml:space="preserve"><value>Nhóm chi phổ biến nhất · {0}</value></data>
+  <data name="ReportFocus" xml:space="preserve"><value>{0} · Bạn {1} · Trung bình {2}</value></data>
+  <data name="ReportFocusHeading" xml:space="preserve"><value>Chi cho sức khỏe và học tập</value></data>
+  <data name="HouseholdOwner" xml:space="preserve"><value>Chủ tài khoản</value></data>
+  <data name="HouseholdContributor" xml:space="preserve"><value>Thiết bị ghi thu chi</value></data>
+  <data name="HouseholdJoin" xml:space="preserve"><value>Tham gia sổ gia đình</value></data>
+  <data name="HouseholdDevices" xml:space="preserve"><value>Thiết bị dùng chung</value></data>
+  <data name="HouseholdInvite" xml:space="preserve"><value>Tạo mã mời</value></data>
+  <data name="HouseholdInviteHint" xml:space="preserve"><value>Mỗi mã dùng một lần trong 15 phút. Thiết bị được mời có thể xem sổ và thêm giao dịch.</value></data>
+  <data name="HouseholdCode" xml:space="preserve"><value>Mã mời</value></data>
+  <data name="HouseholdDeviceName" xml:space="preserve"><value>Tên thiết bị</value></data>
+  <data name="HouseholdInvalidCode" xml:space="preserve"><value>Kiểm tra tên thiết bị và mã mời còn hiệu lực.</value></data>
+  <data name="HouseholdEmpty" xml:space="preserve"><value>Chưa có thiết bị được mời.</value></data>
+  <data name="HouseholdRevoke" xml:space="preserve"><value>Thu hồi quyền</value></data>
+  <data name="HouseholdRevokeHint" xml:space="preserve"><value>Thu hồi quyền xem và ghi giao dịch của thiết bị “{0}”?</value></data>
+  <data name="HouseholdCopyCode" xml:space="preserve"><value>Sao chép mã</value></data>
+  <data name="HouseholdRevoked" xml:space="preserve"><value>Phiên ghi thu chi trên thiết bị này đã kết thúc.</value></data>
+  <data name="HouseholdPassword" xml:space="preserve"><value>Đổi mật khẩu chính</value></data>
+  <data name="HouseholdPasswordHint" xml:space="preserve"><value>Đổi mật khẩu sẽ đăng xuất các phiên chủ tài khoản khác và hủy mã mời đang chờ.</value></data>
+  <data name="HouseholdCurrentPassword" xml:space="preserve"><value>Mật khẩu hiện tại</value></data>
+  <data name="HouseholdNewPassword" xml:space="preserve"><value>Mật khẩu mới</value></data>
+  <data name="HouseholdPasswordInvalid" xml:space="preserve"><value>Nhập mật khẩu mới khác mật khẩu hiện tại và dài ít nhất 15 ký tự.</value></data>
+  <data name="HouseholdPasswordChanged" xml:space="preserve"><value>Đã đổi mật khẩu chính và kết thúc các phiên chủ tài khoản khác.</value></data>
+</root>

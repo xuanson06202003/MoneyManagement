@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>MoneyManagement.Api.1d4a0401-9e13-4b53-9b66-a8df45b7cab2</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MySqlConnector" Version="2.6.1" />
+    <Compile Include="../Core/SpendingProfile.cs" Link="SpendingProfile.cs" />
+    <Compile Include="../Core/PeriodReport.cs" Link="Core/PeriodReport.cs" />
+    <Compile Include="../Core/Finance.cs;../Core/EntryCategory.cs;../Core/LedgerAnalysis.cs;../Core/LocalizedText.cs;../Core/Money.cs;../Core/SavingsGoal.cs;../Core/SpendingGroups.cs" Link="Core/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

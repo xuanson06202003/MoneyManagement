@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>지출 관리</value></data>
+  <data name="TabOverview" xml:space="preserve"><value>요약</value></data>
+  <data name="TabLedger" xml:space="preserve"><value>가계부</value></data>
+  <data name="TabBills" xml:space="preserve"><value>청구서</value></data>
+  <data name="Settings" xml:space="preserve"><value>설정</value></data>
+  <data name="SelectedOption" xml:space="preserve"><value>{0}, 선택됨</value></data>
+  <data name="LedgerLoadError" xml:space="preserve"><value>가계부를 열 수 없습니다. 앱을 다시 시작해 주세요.</value></data>
+  <data name="MonthBadge" xml:space="preserve"><value>{0:yyyy년 M월}</value></data>
+  <data name="OverviewHeading" xml:space="preserve"><value>나에게 맞는 돈 관리</value></data>
+  <data name="OverviewSubtitle" xml:space="preserve"><value>어디에 돈을 쓰는지 확인하고, 원하는 목표를 위해 저축하세요.</value></data>
+  <data name="Income" xml:space="preserve"><value>수입</value></data>
+  <data name="Expenses" xml:space="preserve"><value>지출</value></data>
+  <data name="EntryIncome" xml:space="preserve"><value>수입</value></data>
+  <data name="EntryExpense" xml:space="preserve"><value>지출</value></data>
+  <data name="UpcomingBills" xml:space="preserve"><value>예정된 청구서</value></data>
+  <data name="ViewSchedule" xml:space="preserve"><value>일정 보기</value></data>
+  <data name="NoBills" xml:space="preserve"><value>등록된 청구서 없음</value></data>
+  <data name="AddBillExamples" xml:space="preserve"><value>월세나 구독료 등 정기 결제를 추가하세요.</value></data>
+  <data name="AddBill" xml:space="preserve"><value>청구서 추가</value></data>
+  <data name="AddEntry" xml:space="preserve"><value>거래 추가</value></data>
+  <data name="MonthlyNet" xml:space="preserve"><value>이번 달 순수입</value></data>
+  <data name="NetExplainer" xml:space="preserve"><value>수입에서 지출을 뺀 금액</value></data>
+  <data name="MonthlyLimit" xml:space="preserve"><value>월 지출 한도</value></data>
+  <data name="Edit" xml:space="preserve"><value>수정</value></data>
+  <data name="SetLimitShort" xml:space="preserve"><value>한도 설정</value></data>
+  <data name="SetLimitHint" xml:space="preserve"><value>한도를 설정하면 오늘 쓸 수 있는 금액을 확인할 수 있습니다.</value></data>
+  <data name="OverBudget" xml:space="preserve"><value>한도를 {0} 초과했습니다</value></data>
+  <data name="BudgetUsed" xml:space="preserve"><value>지출 한도에 도달했습니다</value></data>
+  <data name="BudgetWarning" xml:space="preserve"><value>한도의 80% 이상을 사용했습니다</value></data>
+  <data name="BudgetRemaining" xml:space="preserve"><value>한도까지 {0} 남았습니다</value></data>
+  <data name="BudgetDailyDetail" xml:space="preserve"><value>오늘을 포함한 {0}일에 나눈 금액입니다.</value></data>
+  <data name="BudgetLastDayDetail" xml:space="preserve"><value>오늘은 이번 달의 마지막 날입니다.</value></data>
+  <data name="BillShortfall" xml:space="preserve"><value>미결제 청구서를 포함하면 한도를 {0} 초과합니다.</value></data>
+  <data name="BillReserve" xml:space="preserve"><value>미결제 청구서에 {0}을(를) 배정했습니다.</value></data>
+  <data name="DailyAllowance" xml:space="preserve"><value>하루에 쓸 수 있는 금액</value></data>
+  <data name="MonthHeading" xml:space="preserve"><value>{0:yyyy년 M월}</value></data>
+  <data name="PreviousMonth" xml:space="preserve"><value>이전 달</value></data>
+  <data name="NextMonth" xml:space="preserve"><value>다음 달</value></data>
+  <data name="AllEntries" xml:space="preserve"><value>전체</value></data>
+  <data name="NoEntriesThisMonth" xml:space="preserve"><value>이 달에는 거래가 없습니다.</value></data>
+  <data name="Today" xml:space="preserve"><value>오늘</value></data>
+  <data name="LedgerHeading" xml:space="preserve"><value>가계부</value></data>
+  <data name="NewEntry" xml:space="preserve"><value>거래 추가</value></data>
+  <data name="EditEntryAccessibility" xml:space="preserve"><value>{0}, {1}. 거래 수정</value></data>
+  <data name="BillSchedule" xml:space="preserve"><value>결제 일정</value></data>
+  <data name="EmptyBillSchedule" xml:space="preserve"><value>예정된 결제가 없습니다</value></data>
+  <data name="EmptyBillScheduleHint" xml:space="preserve"><value>첫 결제일을 입력하면 설정한 주기에 따라 다음 결제일을 계산합니다.</value></data>
+  <data name="Overdue" xml:space="preserve"><value>연체</value></data>
+  <data name="DueToday" xml:space="preserve"><value>오늘 결제</value></data>
+  <data name="Upcoming" xml:space="preserve"><value>예정</value></data>
+  <data name="Add" xml:space="preserve"><value>추가</value></data>
+  <data name="OpenBillAccessibility" xml:space="preserve"><value>{0}, {1}, {2}. 청구서 열기</value></data>
+  <data name="Weekly" xml:space="preserve"><value>매주</value></data>
+  <data name="Monthly" xml:space="preserve"><value>매월</value></data>
+  <data name="Yearly" xml:space="preserve"><value>매년</value></data>
+  <data name="EveryDays" xml:space="preserve"><value>{0}일마다</value></data>
+  <data name="EveryDay" xml:space="preserve"><value>매일</value></data>
+  <data name="CustomDays" xml:space="preserve"><value>결제 간격 직접 설정</value></data>
+  <data name="Language" xml:space="preserve"><value>언어</value></data>
+  <data name="Currency" xml:space="preserve"><value>통화</value></data>
+  <data name="CurrencyNameVND" xml:space="preserve"><value>베트남 동</value></data>
+  <data name="CurrencyNameUSD" xml:space="preserve"><value>미국 달러</value></data>
+  <data name="CurrencyNameAUD" xml:space="preserve"><value>호주 달러</value></data>
+  <data name="CurrencyNameCAD" xml:space="preserve"><value>캐나다 달러</value></data>
+  <data name="CurrencyNameSGD" xml:space="preserve"><value>싱가포르 달러</value></data>
+  <data name="CurrencyNameGBP" xml:space="preserve"><value>영국 파운드</value></data>
+  <data name="CurrencyNameEUR" xml:space="preserve"><value>유로</value></data>
+  <data name="CurrencyNameKRW" xml:space="preserve"><value>대한민국 원</value></data>
+  <data name="CurrencyNameJPY" xml:space="preserve"><value>일본 엔</value></data>
+  <data name="CurrencyNameTWD" xml:space="preserve"><value>신타이완 달러</value></data>
+  <data name="CurrencyNameCNY" xml:space="preserve"><value>중국 위안</value></data>
+  <data name="CurrencyLocked" xml:space="preserve"><value>거래 등 금융 데이터를 기록한 뒤에는 통화를 변경할 수 없습니다.</value></data>
+  <data name="Choose" xml:space="preserve"><value>선택</value></data>
+  <data name="AmountPerMonth" xml:space="preserve"><value>월 {0}</value></data>
+  <data name="NoLimit" xml:space="preserve"><value>한도 없음</value></data>
+  <data name="Budget" xml:space="preserve"><value>예산</value></data>
+  <data name="Set" xml:space="preserve"><value>설정</value></data>
+  <data name="LocalLedger" xml:space="preserve"><value>가계부가 이 기기에 저장됩니다.</value></data>
+  <data name="ReminderTime" xml:space="preserve"><value>알림 시간</value></data>
+  <data name="DailyReminderOff" xml:space="preserve"><value>매일 알림이 꺼져 있습니다.</value></data>
+  <data name="NotificationsDisabled" xml:space="preserve"><value>이 기기의 앱 알림이 꺼져 있습니다.</value></data>
+  <data name="RemindersUnavailable" xml:space="preserve"><value>이 기기에서 알림을 설정할 수 없습니다.</value></data>
+  <data name="ReminderScheduled" xml:space="preserve"><value>매일 {0:HH:mm}에 알림을 보냅니다.</value></data>
+  <data name="ReminderChecking" xml:space="preserve"><value>알림 확인 중…</value></data>
+  <data name="EnableNotifications" xml:space="preserve"><value>알림 켜기</value></data>
+  <data name="EnableNotificationsHint" xml:space="preserve"><value>알림을 받으려면 앱 알림을 켜 주세요.</value></data>
+  <data name="OpenSettings" xml:space="preserve"><value>설정 열기</value></data>
+  <data name="ScheduleFailed" xml:space="preserve"><value>알림을 설정할 수 없음</value></data>
+  <data name="ScheduleFailedHint" xml:space="preserve"><value>이 기기에 알림을 예약하지 못했습니다.</value></data>
+  <data name="EntryExample" xml:space="preserve"><value>예: 커피, 아르바이트 급여</value></data>
+  <data name="EntryType" xml:space="preserve"><value>거래 유형</value></data>
+  <data name="EntryName" xml:space="preserve"><value>거래 이름 (선택 사항)</value></data>
+  <data name="Category" xml:space="preserve"><value>카테고리</value></data>
+  <data name="EntryDate" xml:space="preserve"><value>거래 날짜</value></data>
+  <data name="LinkedBillEntry" xml:space="preserve"><value>결제 예정일이 {0:d}인 청구서의 결제입니다.</value></data>
+  <data name="EditEntry" xml:space="preserve"><value>거래 수정</value></data>
+  <data name="SaveEntry" xml:space="preserve"><value>거래 저장</value></data>
+  <data name="EntryInvalid" xml:space="preserve"><value>올바른 금액, 카테고리, 날짜를 입력해 주세요.</value></data>
+  <data name="DeleteEntryPrompt" xml:space="preserve"><value>가계부에서 ‘{0}’ 거래를 삭제할까요?</value></data>
+  <data name="DeleteBillEntryPrompt" xml:space="preserve"><value>‘{0}’을(를) 삭제할까요? 결제 일정이 남아 있다면 다시 미결제 상태로 표시됩니다.</value></data>
+  <data name="DeleteEntry" xml:space="preserve"><value>거래 삭제</value></data>
+  <data name="Keep" xml:space="preserve"><value>유지</value></data>
+  <data name="BillExample" xml:space="preserve"><value>예: 월세, 넷플릭스</value></data>
+  <data name="DaysExample" xml:space="preserve"><value>예: 10</value></data>
+  <data name="DaysBetweenBills" xml:space="preserve"><value>결제 간격 (일)</value></data>
+  <data name="DaysHint" xml:space="preserve"><value>1일부터 365일까지 입력하세요.</value></data>
+  <data name="BillName" xml:space="preserve"><value>청구서 이름</value></data>
+  <data name="FirstDueDate" xml:space="preserve"><value>첫 결제 예정일</value></data>
+  <data name="NextDueDate" xml:space="preserve"><value>다음 결제 예정일</value></data>
+  <data name="Repeat" xml:space="preserve"><value>반복</value></data>
+  <data name="EditBill" xml:space="preserve"><value>청구서 수정</value></data>
+  <data name="SaveBill" xml:space="preserve"><value>청구서 저장</value></data>
+  <data name="BillInvalid" xml:space="preserve"><value>이름과 올바른 금액, 결제일을 입력해 주세요.</value></data>
+  <data name="DaysInvalid" xml:space="preserve"><value>1일에서 365일 사이의 간격을 선택하세요.</value></data>
+  <data name="MarkPaid" xml:space="preserve"><value>결제 완료 표시</value></data>
+  <data name="SkipOccurrence" xml:space="preserve"><value>이번 결제 건너뛰기</value></data>
+  <data name="ConfirmPaid" xml:space="preserve"><value>오늘 지출로 {0}을(를) 기록하고 다음 결제일로 넘어갈까요?</value></data>
+  <data name="ConfirmSkip" xml:space="preserve"><value>{0:d} 결제를 건너뛰고 다음 결제일로 넘어갈까요?</value></data>
+  <data name="RecordPayment" xml:space="preserve"><value>결제 기록</value></data>
+  <data name="ConfirmSkipButton" xml:space="preserve"><value>결제 건너뛰기</value></data>
+  <data name="Cancel" xml:space="preserve"><value>취소</value></data>
+  <data name="DeleteBill" xml:space="preserve"><value>청구서 삭제</value></data>
+  <data name="DeleteBillPrompt" xml:space="preserve"><value>‘{0}’의 향후 결제 추적을 중단할까요?</value></data>
+  <data name="MonthlySpendingLimit" xml:space="preserve"><value>월 지출 한도</value></data>
+  <data name="DailyBudgetReminder" xml:space="preserve"><value>매일 예산 알림</value></data>
+  <data name="SetMonthlyLimit" xml:space="preserve"><value>월 한도 설정</value></data>
+  <data name="SaveLimit" xml:space="preserve"><value>한도 저장</value></data>
+  <data name="LimitInvalid" xml:space="preserve"><value>선택한 통화로 0보다 큰 한도를 입력하세요.</value></data>
+  <data name="DeleteLimit" xml:space="preserve"><value>한도 삭제</value></data>
+  <data name="DeleteLimitPrompt" xml:space="preserve"><value>월 한도를 삭제하고 매일 알림을 끌까요?</value></data>
+  <data name="SaveErrorTitle" xml:space="preserve"><value>저장할 수 없음</value></data>
+  <data name="SaveErrorHint" xml:space="preserve"><value>기기의 저장 공간을 확인한 뒤 다시 시도하세요.</value></data>
+  <data name="WholeAmountExample" xml:space="preserve"><value>예: 150</value></data>
+  <data name="DecimalAmountExample" xml:space="preserve"><value>예: 25.50</value></data>
+  <data name="Amount" xml:space="preserve"><value>금액</value></data>
+  <data name="AmountShortcutsHint" xml:space="preserve"><value>K = 천 · M = 백만</value></data>
+  <data name="AmountShortcutValue" xml:space="preserve"><value>저장할 금액: {0}</value></data>
+  <data name="AmountUnitUnits" xml:space="preserve"><value>기본 단위, 1배</value></data>
+  <data name="AmountUnitThousands" xml:space="preserve"><value>천 단위, k</value></data>
+  <data name="AmountUnitMillions" xml:space="preserve"><value>백만 단위, m</value></data>
+  <data name="Close" xml:space="preserve"><value>닫기</value></data>
+  <data name="Delete" xml:space="preserve"><value>삭제</value></data>
+  <data name="CategoryFood" xml:space="preserve"><value>외식·음료</value></data>
+  <data name="CategoryTransport" xml:space="preserve"><value>교통</value></data>
+  <data name="CategoryShopping" xml:space="preserve"><value>쇼핑</value></data>
+  <data name="CategoryEntertainment" xml:space="preserve"><value>여가·오락</value></data>
+  <data name="CategoryEducation" xml:space="preserve"><value>교육</value></data>
+  <data name="CategoryHousing" xml:space="preserve"><value>주거</value></data>
+  <data name="CategoryHealth" xml:space="preserve"><value>건강</value></data>
+  <data name="CategoryOther" xml:space="preserve"><value>기타</value></data>
+  <data name="CategorySalary" xml:space="preserve"><value>급여</value></data>
+  <data name="CategorySideWork" xml:space="preserve"><value>부업</value></data>
+  <data name="CategoryGifts" xml:space="preserve"><value>선물</value></data>
+  <data name="CategoryBills" xml:space="preserve"><value>청구서</value></data>
+  <data name="BudgetNotificationTitle" xml:space="preserve"><value>예산을 확인할 시간입니다</value></data>
+  <data name="BudgetNotificationBody" xml:space="preserve"><value>앱을 열어 오늘 쓴 금액과 남은 금액을 확인하세요.</value></data>
+  <data name="NotificationChannel" xml:space="preserve"><value>매일 알림</value></data>
+  <data name="SavingsGoal" xml:space="preserve"><value>저축 목표</value></data>
+  <data name="SetSavingsGoalShort" xml:space="preserve"><value>목표 설정</value></data>
+  <data name="SetSavingsGoal" xml:space="preserve"><value>저축 목표 설정</value></data>
+  <data name="EditSavingsGoal" xml:space="preserve"><value>저축 목표 수정</value></data>
+  <data name="SaveSavingsGoal" xml:space="preserve"><value>목표 저장</value></data>
+  <data name="SavingsGoalIntro" xml:space="preserve"><value>목표 금액을 정하면 한 번에 얼마씩 모으면 되는지 확인할 수 있습니다.</value></data>
+  <data name="SavingsGoalProgress" xml:space="preserve"><value>모은 금액 {0} / {1}</value></data>
+  <data name="SavingsGoalDate" xml:space="preserve"><value>목표 날짜 · {0}</value></data>
+  <data name="SavingsGoalRemaining" xml:space="preserve"><value>{0} 더 모으면 달성</value></data>
+  <data name="SavingsGoalReached" xml:space="preserve"><value>저축 목표를 달성했습니다!</value></data>
+  <data name="SavingsGoalOverdue" xml:space="preserve"><value>목표 날짜가 지났습니다. 새 날짜를 선택하면 저축액을 다시 계산합니다.</value></data>
+  <data name="SavingsGoalExample" xml:space="preserve"><value>{1}번에 걸쳐 {0}씩 모아 보세요.</value></data>
+  <data name="SavingsGoalOnePayment" xml:space="preserve"><value>목표 날짜까지 {0}을(를) 모으세요.</value></data>
+  <data name="SavingsGoalWeekly" xml:space="preserve"><value>오늘부터 {1}주 동안 매주 약 {0}을(를) 모아 보세요.</value></data>
+  <data name="SavingsGoalAction" xml:space="preserve"><value>수입이 들어오면 정한 금액을 저축하고 모은 금액을 업데이트하세요.</value></data>
+  <data name="SavingsGoalTarget" xml:space="preserve"><value>목표 금액</value></data>
+  <data name="SavingsGoalSaved" xml:space="preserve"><value>이미 모은 금액</value></data>
+  <data name="SavingsGoalSavedHint" xml:space="preserve"><value>0부터 시작한다면 비워 두세요.</value></data>
+  <data name="SavingsGoalAddDate" xml:space="preserve"><value>목표 날짜 추가</value></data>
+  <data name="SavingsGoalDateLabel" xml:space="preserve"><value>목표 날짜</value></data>
+  <data name="SavingsGoalTargetInvalid" xml:space="preserve"><value>0보다 큰 목표 금액을 입력하세요.</value></data>
+  <data name="SavingsGoalSavedInvalid" xml:space="preserve"><value>올바른 저축액을 입력하거나 비워 두세요.</value></data>
+  <data name="SavingsGoalDateInvalid" xml:space="preserve"><value>오늘 또는 이후 날짜를 선택하세요.</value></data>
+  <data name="DeleteSavingsGoal" xml:space="preserve"><value>저축 목표 삭제</value></data>
+  <data name="DeleteSavingsGoalPrompt" xml:space="preserve"><value>저축 목표와 기록한 저축액을 삭제할까요?</value></data>
+  <data name="OpenEntryListAccessibility" xml:space="preserve"><value>{0}, {1}. 거래 내역 보기</value></data>
+  <data name="LedgerFilters" xml:space="preserve"><value>필터</value></data>
+  <data name="SpendingAnalysis" xml:space="preserve"><value>지출 분석</value></data>
+  <data name="ClearFilters" xml:space="preserve"><value>필터 초기화</value></data>
+  <data name="TotalIncome" xml:space="preserve"><value>총수입</value></data>
+  <data name="TotalSpending" xml:space="preserve"><value>총지출</value></data>
+  <data name="AllCategories" xml:space="preserve"><value>모든 카테고리</value></data>
+  <data name="FilterRangeHint" xml:space="preserve"><value>양 끝점을 끌어 범위를 정하세요. 금액을 누르면 직접 입력할 수 있습니다.</value></data>
+  <data name="MinimumAmount" xml:space="preserve"><value>최소 금액</value></data>
+  <data name="MaximumAmount" xml:space="preserve"><value>최대 금액</value></data>
+  <data name="ApplyFilters" xml:space="preserve"><value>필터 적용</value></data>
+  <data name="FilterAmountInvalid" xml:space="preserve"><value>선택한 통화로 올바른 금액을 입력하세요.</value></data>
+  <data name="FilteredAmountRange" xml:space="preserve"><value>{0} ~ {1}</value></data>
+  <data name="FilteredMinimum" xml:space="preserve"><value>{0} 이상</value></data>
+  <data name="FilteredMaximum" xml:space="preserve"><value>{0} 이하</value></data>
+  <data name="NoMatchingEntries" xml:space="preserve"><value>필터에 맞는 거래가 없습니다.</value></data>
+  <data name="NoMatchingExpenses" xml:space="preserve"><value>필터에 맞는 지출이 없습니다.</value></data>
+  <data name="NoExpensesThisMonth" xml:space="preserve"><value>이 달에는 지출이 없습니다.</value></data>
+  <data name="CategoryGroceries" xml:space="preserve"><value>식료품</value></data>
+  <data name="CategoryTravel" xml:space="preserve"><value>여행</value></data>
+  <data name="AmountRange" xml:space="preserve"><value>금액 범위</value></data>
+  <data name="AmountBoundAccessibility" xml:space="preserve"><value>{0}, {1}. 누르면 금액을 직접 입력할 수 있습니다.</value></data>
+  <data name="CategoryRent" xml:space="preserve"><value>월세</value></data>
+  <data name="CategoryMortgage" xml:space="preserve"><value>주택담보대출 상환</value></data>
+  <data name="CategoryFuel" xml:space="preserve"><value>주유비</value></data>
+  <data name="CategorySubscriptions" xml:space="preserve"><value>구독료</value></data>
+  <data name="CategoryUtilities" xml:space="preserve"><value>공과금·인터넷</value></data>
+  <data name="SpendingRent" xml:space="preserve"><value>주거비</value></data>
+  <data name="SpendingLiving" xml:space="preserve"><value>생활비</value></data>
+  <data name="SpendingLifestyle" xml:space="preserve"><value>여가·생활</value></data>
+  <data name="SpendingTransport" xml:space="preserve"><value>교통비</value></data>
+  <data name="SpendingUtilities" xml:space="preserve"><value>공과금·기타 청구서</value></data>
+  <data name="SpendingHealthEducation" xml:space="preserve"><value>건강·교육</value></data>
+  <data name="SpendingOther" xml:space="preserve"><value>기타 지출</value></data>
+  <data name="ChartTotal" xml:space="preserve"><value>표시된 지출 합계</value></data>
+  <data name="ChartEmptySelection" xml:space="preserve"><value>지출이 있는 그룹이나 하위 카테고리를 포함하면 차트에 표시됩니다.</value></data>
+  <data name="ChartGroupAccessibility" xml:space="preserve"><value>{0}, {1}, {2}. 하위 카테고리 펼치기 또는 접기</value></data>
+  <data name="CustomizeChart" xml:space="preserve"><value>차트 맞춤 설정</value></data>
+  <data name="ChartCustomizeHint" xml:space="preserve"><value>집계에 포함할 그룹과 하위 카테고리를 선택하세요. 그룹을 누르면 수정할 수 있습니다.</value></data>
+  <data name="ChartInclude" xml:space="preserve"><value>차트에 {0} 포함</value></data>
+  <data name="ChartNameHint" xml:space="preserve"><value>표시할 이름을 입력하세요.</value></data>
+  <data name="ChartNameInvalid" xml:space="preserve"><value>이미 사용 중인 이름과 다른 이름을 입력하세요.</value></data>
+  <data name="AddChartGroup" xml:space="preserve"><value>그룹 추가</value></data>
+  <data name="RenameChartGroup" xml:space="preserve"><value>그룹 이름 변경</value></data>
+  <data name="AddChartCategory" xml:space="preserve"><value>하위 카테고리 추가</value></data>
+  <data name="MoveChartCategory" xml:space="preserve"><value>이동</value></data>
+  <data name="SaveChart" xml:space="preserve"><value>저장</value></data>
+  <data name="SyncAccount" xml:space="preserve"><value>가계부 동기화</value></data>
+  <data name="SyncUsername" xml:space="preserve"><value>사용자 이름</value></data>
+  <data name="SyncPassword" xml:space="preserve"><value>비밀번호</value></data>
+  <data name="SyncSignIn" xml:space="preserve"><value>로그인</value></data>
+  <data name="SyncRegister" xml:space="preserve"><value>계정 만들기</value></data>
+  <data name="SyncRegisterHint" xml:space="preserve"><value>사용자 이름에는 영문자, 숫자, 밑줄을 사용해 3~32자로 입력하세요. 비밀번호는 15자 이상이어야 합니다.</value></data>
+  <data name="SyncCredentialsInvalid" xml:space="preserve"><value>사용자 이름과 비밀번호를 확인한 뒤 다시 시도하세요.</value></data>
+  <data name="SyncUsernameUsed" xml:space="preserve"><value>이미 사용 중인 사용자 이름입니다.</value></data>
+  <data name="SyncAccountMismatch" xml:space="preserve"><value>다른 계정으로 전환하려면 먼저 로그아웃하세요.</value></data>
+  <data name="SyncNow" xml:space="preserve"><value>지금 동기화</value></data>
+  <data name="SyncComplete" xml:space="preserve"><value>가계부가 최신 상태입니다.</value></data>
+  <data name="SyncPending" xml:space="preserve"><value>이 기기에 저장된 변경 사항이 동기화를 기다리고 있습니다.</value></data>
+  <data name="SyncExpired" xml:space="preserve"><value>동기화를 계속하려면 다시 로그인하세요.</value></data>
+  <data name="SyncRateLimited" xml:space="preserve"><value>시도 횟수가 너무 많습니다. 1분 뒤에 다시 시도하세요.</value></data>
+  <data name="SyncFailed" xml:space="preserve"><value>작업을 완료하지 못했습니다. 연결을 확인한 뒤 다시 시도하세요.</value></data>
+  <data name="SyncCopyDevice" xml:space="preserve"><value>기기 가계부 복사</value></data>
+  <data name="SyncCopyHint" xml:space="preserve"><value>로그인하지 않고 쓰던 가계부를 이 계정에 복사합니다. 원본은 기기에 남습니다.</value></data>
+  <data name="SyncDeviceEmpty" xml:space="preserve"><value>로그인하지 않고 쓰던 가계부가 비어 있습니다.</value></data>
+  <data name="SyncConflict" xml:space="preserve"><value>기기와 서버의 가계부 버전이 다릅니다.</value></data>
+  <data name="SyncUseDevice" xml:space="preserve"><value>기기 사본 사용</value></data>
+  <data name="SyncUseServer" xml:space="preserve"><value>서버 사본 사용</value></data>
+  <data name="SyncReplaceServer" xml:space="preserve"><value>기기에 저장된 가계부가 서버의 가계부를 대체합니다.</value></data>
+  <data name="SyncReplaceDevice" xml:space="preserve"><value>서버의 가계부로 이 기기의 가계부와 동기화되지 않은 변경 사항을 덮어씁니다.</value></data>
+  <data name="SyncSignOut" xml:space="preserve"><value>로그아웃</value></data>
+  <data name="SyncSignOutHint" xml:space="preserve"><value>동기화되지 않은 변경 사항은 이 기기에 남습니다. 나중에 다시 로그인하면 동기화할 수 있습니다.</value></data>
+  <data name="SyncDeleteAccount" xml:space="preserve"><value>계정 삭제</value></data>
+  <data name="SyncDeleteHint" xml:space="preserve"><value>계정과 동기화된 가계부를 영구적으로 삭제합니다. 확인하려면 비밀번호를 입력하세요.</value></data>
+  <data name="SyncDeleted" xml:space="preserve"><value>계정과 동기화된 가계부를 삭제했습니다.</value></data>
+  <data name="ProfileTitle" xml:space="preserve"><value>선택 입력 정보</value></data>
+  <data name="ProfilePurpose" xml:space="preserve"><value>두 질문 모두 건너뛸 수 있습니다. 응답은 지역과 연령대별 분기 지출 통계에 사용됩니다.</value></data>
+  <data name="ProfileAgeBand" xml:space="preserve"><value>연령대</value></data>
+  <data name="ProfileProvince" xml:space="preserve"><value>베트남 거주 성·시</value></data>
+  <data name="ProfileNoAnswer" xml:space="preserve"><value>응답하지 않음</value></data>
+  <data name="ProfileUnder18" xml:space="preserve"><value>18세 미만</value></data>
+  <data name="ProfileContinue" xml:space="preserve"><value>저장하고 계속</value></data>
+  <data name="ProfileSave" xml:space="preserve"><value>정보 저장</value></data>
+  <data name="ProfileSkip" xml:space="preserve"><value>건너뛰기</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>선택 입력 정보를 저장했습니다.</value></data>
+  <data name="PeriodReports" xml:space="preserve"><value>분기·연간 보고서</value></data>
+  <data name="ReportQuarter" xml:space="preserve"><value>분기별</value></data>
+  <data name="ReportYear" xml:space="preserve"><value>연간</value></data>
+  <data name="ReportPeriod" xml:space="preserve"><value>보고 기간</value></data>
+  <data name="ReportQuarterTitle" xml:space="preserve"><value>{1}년 {0}분기</value></data>
+  <data name="ReportPrevious" xml:space="preserve"><value>이전 기간</value></data>
+  <data name="ReportNext" xml:space="preserve"><value>다음 기간</value></data>
+  <data name="ReportNet" xml:space="preserve"><value>수입과 지출의 차이</value></data>
+  <data name="ReportTopExpense" xml:space="preserve"><value>지출이 가장 많은 항목</value></data>
+  <data name="ReportGoals" xml:space="preserve"><value>기간 목표</value></data>
+  <data name="ReportIncomeGoal" xml:space="preserve"><value>수입 목표</value></data>
+  <data name="ReportExpenseGoal" xml:space="preserve"><value>지출 한도</value></data>
+  <data name="ReportIncomeDifference" xml:space="preserve"><value>실제 수입 − 목표</value></data>
+  <data name="ReportExpenseDifference" xml:space="preserve"><value>실제 지출 − 한도</value></data>
+  <data name="ReportGoalHint" xml:space="preserve"><value>목표를 설정하지 않거나 지우려면 비워 두세요.</value></data>
+  <data name="ReportGoalInvalid" xml:space="preserve"><value>올바른 금액을 입력하거나 비워 두세요.</value></data>
+  <data name="ReportCompare" xml:space="preserve"><value>참여 사용자와 비교</value></data>
+  <data name="ReportSharingHint" xml:space="preserve"><value>동기화한 거래를 통계 집계에 사용하도록 허용할 수 있습니다. 보고서에는 같은 통화를 쓰는 그룹의 수치만 표시합니다. 동기화 후 선택이 적용됩니다.</value></data>
+  <data name="ReportOptIn" xml:space="preserve"><value>통계 집계에 참여</value></data>
+  <data name="ReportOptOut" xml:space="preserve"><value>통계 참여 중단</value></data>
+  <data name="ReportLoading" xml:space="preserve"><value>참여 사용자 통계 불러오는 중…</value></data>
+  <data name="ReportNotEnoughData" xml:space="preserve"><value>이 기간에 해당 통화로 거래를 기록한 참여 계정이 부족합니다.</value></data>
+  <data name="ReportSample" xml:space="preserve"><value>이 기간 거래가 있는 참여 계정 {0}개 · {1}</value></data>
+  <data name="ReportYou" xml:space="preserve"><value>내 금액</value></data>
+  <data name="ReportMean" xml:space="preserve"><value>계정당 평균</value></data>
+  <data name="ReportMedian" xml:space="preserve"><value>중앙값</value></data>
+  <data name="ReportCommonIncome" xml:space="preserve"><value>가장 흔한 수입원 · {0}</value></data>
+  <data name="ReportCommonExpense" xml:space="preserve"><value>가장 흔한 지출 항목 · {0}</value></data>
+  <data name="ReportFocus" xml:space="preserve"><value>{0} · 내 금액 {1} · 평균 {2}</value></data>
+  <data name="ReportFocusHeading" xml:space="preserve"><value>건강 및 학습 지출</value></data>
+  <data name="HouseholdOwner" xml:space="preserve"><value>계정 소유자</value></data>
+  <data name="HouseholdContributor" xml:space="preserve"><value>거래 입력 기기</value></data>
+  <data name="HouseholdJoin" xml:space="preserve"><value>가족 가계부 참여</value></data>
+  <data name="HouseholdDevices" xml:space="preserve"><value>공유 기기</value></data>
+  <data name="HouseholdInvite" xml:space="preserve"><value>초대 코드 만들기</value></data>
+  <data name="HouseholdInviteHint" xml:space="preserve"><value>코드는 15분 이내에 한 번 사용할 수 있습니다. 초대받은 기기는 가계부를 보고 거래를 추가할 수 있습니다.</value></data>
+  <data name="HouseholdCode" xml:space="preserve"><value>초대 코드</value></data>
+  <data name="HouseholdDeviceName" xml:space="preserve"><value>기기 이름</value></data>
+  <data name="HouseholdInvalidCode" xml:space="preserve"><value>기기 이름과 초대 코드가 유효한지 확인하세요.</value></data>
+  <data name="HouseholdEmpty" xml:space="preserve"><value>초대된 기기가 없습니다.</value></data>
+  <data name="HouseholdRevoke" xml:space="preserve"><value>접근 권한 회수</value></data>
+  <data name="HouseholdRevokeHint" xml:space="preserve"><value>‘{0}’ 기기의 가계부 접근 권한을 회수할까요?</value></data>
+  <data name="HouseholdCopyCode" xml:space="preserve"><value>코드 복사</value></data>
+  <data name="HouseholdRevoked" xml:space="preserve"><value>이 기기의 공유 가계부 접근 권한이 종료되었습니다.</value></data>
+  <data name="HouseholdPassword" xml:space="preserve"><value>소유자 비밀번호 변경</value></data>
+  <data name="HouseholdPasswordHint" xml:space="preserve"><value>비밀번호를 변경하면 다른 소유자 세션이 로그아웃되고 대기 중인 초대가 취소됩니다.</value></data>
+  <data name="HouseholdCurrentPassword" xml:space="preserve"><value>현재 비밀번호</value></data>
+  <data name="HouseholdNewPassword" xml:space="preserve"><value>새 비밀번호</value></data>
+  <data name="HouseholdPasswordInvalid" xml:space="preserve"><value>현재 비밀번호와 다른 15자 이상의 비밀번호를 입력하세요.</value></data>
+  <data name="HouseholdPasswordChanged" xml:space="preserve"><value>소유자 비밀번호를 변경하고 다른 소유자 세션을 종료했습니다.</value></data>
+</root>

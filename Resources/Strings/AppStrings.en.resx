@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>Money Management</value></data>
+  <data name="TabOverview" xml:space="preserve"><value>Overview</value></data>
+  <data name="TabLedger" xml:space="preserve"><value>Ledger</value></data>
+  <data name="TabBills" xml:space="preserve"><value>Bills</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="SelectedOption" xml:space="preserve"><value>{0}, selected</value></data>
+  <data name="LedgerLoadError" xml:space="preserve"><value>Couldn’t open your ledger. Restart the app to try again.</value></data>
+  <data name="MonthBadge" xml:space="preserve"><value>{0:MMM}  /  {0:yyyy}</value></data>
+  <data name="OverviewHeading" xml:space="preserve"><value>Manage money your way.</value></data>
+  <data name="OverviewSubtitle" xml:space="preserve"><value>See where your money goes. Save for what you love.</value></data>
+  <data name="Income" xml:space="preserve"><value>Income</value></data>
+  <data name="Expenses" xml:space="preserve"><value>Expenses</value></data>
+  <data name="EntryIncome" xml:space="preserve"><value>Income</value></data>
+  <data name="EntryExpense" xml:space="preserve"><value>Expense</value></data>
+  <data name="UpcomingBills" xml:space="preserve"><value>Upcoming bills</value></data>
+  <data name="ViewSchedule" xml:space="preserve"><value>View schedule</value></data>
+  <data name="NoBills" xml:space="preserve"><value>No bills yet</value></data>
+  <data name="AddBillExamples" xml:space="preserve"><value>Add rent, subscriptions, or other recurring payments.</value></data>
+  <data name="AddBill" xml:space="preserve"><value>Add bill</value></data>
+  <data name="AddEntry" xml:space="preserve"><value>Add transaction</value></data>
+  <data name="MonthlyNet" xml:space="preserve"><value>Net this month</value></data>
+  <data name="NetExplainer" xml:space="preserve"><value>Income minus expenses</value></data>
+  <data name="MonthlyLimit" xml:space="preserve"><value>Monthly limit</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="SetLimitShort" xml:space="preserve"><value>Set limit</value></data>
+  <data name="SetLimitHint" xml:space="preserve"><value>Set a limit to see how much you can spend today.</value></data>
+  <data name="OverBudget" xml:space="preserve"><value>{0} over your limit</value></data>
+  <data name="BudgetUsed" xml:space="preserve"><value>You’ve reached your limit</value></data>
+  <data name="BudgetWarning" xml:space="preserve"><value>You’ve used at least 80% of your limit</value></data>
+  <data name="BudgetRemaining" xml:space="preserve"><value>{0} left within your limit</value></data>
+  <data name="BudgetDailyDetail" xml:space="preserve"><value>Spread over {0} days, including today.</value></data>
+  <data name="BudgetLastDayDetail" xml:space="preserve"><value>Today is the last day of the month.</value></data>
+  <data name="BillShortfall" xml:space="preserve"><value>With unpaid bills included, you’ll be {0} over your limit.</value></data>
+  <data name="BillReserve" xml:space="preserve"><value>{0} set aside for unpaid bills.</value></data>
+  <data name="DailyAllowance" xml:space="preserve"><value>Available per day</value></data>
+  <data name="MonthHeading" xml:space="preserve"><value>{0:MMMM yyyy}</value></data>
+  <data name="PreviousMonth" xml:space="preserve"><value>Previous month</value></data>
+  <data name="NextMonth" xml:space="preserve"><value>Next month</value></data>
+  <data name="AllEntries" xml:space="preserve"><value>All</value></data>
+  <data name="NoEntriesThisMonth" xml:space="preserve"><value>No transactions in this month.</value></data>
+  <data name="Today" xml:space="preserve"><value>Today</value></data>
+  <data name="LedgerHeading" xml:space="preserve"><value>Ledger</value></data>
+  <data name="NewEntry" xml:space="preserve"><value>Add entry</value></data>
+  <data name="EditEntryAccessibility" xml:space="preserve"><value>{0}, {1}. Edit transaction</value></data>
+  <data name="BillSchedule" xml:space="preserve"><value>Bill schedule</value></data>
+  <data name="EmptyBillSchedule" xml:space="preserve"><value>Your schedule is empty</value></data>
+  <data name="EmptyBillScheduleHint" xml:space="preserve"><value>Add the first due date. The app will calculate future dates using the schedule you choose.</value></data>
+  <data name="Overdue" xml:space="preserve"><value>Overdue</value></data>
+  <data name="DueToday" xml:space="preserve"><value>Due today</value></data>
+  <data name="Upcoming" xml:space="preserve"><value>Upcoming</value></data>
+  <data name="Add" xml:space="preserve"><value>Add</value></data>
+  <data name="OpenBillAccessibility" xml:space="preserve"><value>{0}, {1}, {2}. Open bill</value></data>
+  <data name="Weekly" xml:space="preserve"><value>Weekly</value></data>
+  <data name="Monthly" xml:space="preserve"><value>Monthly</value></data>
+  <data name="Yearly" xml:space="preserve"><value>Yearly</value></data>
+  <data name="EveryDays" xml:space="preserve"><value>Every {0} days</value></data>
+  <data name="EveryDay" xml:space="preserve"><value>Daily</value></data>
+  <data name="CustomDays" xml:space="preserve"><value>Custom interval</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Currency" xml:space="preserve"><value>Currency</value></data>
+  <data name="CurrencyNameVND" xml:space="preserve"><value>Vietnamese dong</value></data>
+  <data name="CurrencyNameUSD" xml:space="preserve"><value>US dollar</value></data>
+  <data name="CurrencyNameAUD" xml:space="preserve"><value>Australian dollar</value></data>
+  <data name="CurrencyNameCAD" xml:space="preserve"><value>Canadian dollar</value></data>
+  <data name="CurrencyNameSGD" xml:space="preserve"><value>Singapore dollar</value></data>
+  <data name="CurrencyNameGBP" xml:space="preserve"><value>British pound</value></data>
+  <data name="CurrencyNameEUR" xml:space="preserve"><value>Euro</value></data>
+  <data name="CurrencyNameKRW" xml:space="preserve"><value>South Korean won</value></data>
+  <data name="CurrencyNameJPY" xml:space="preserve"><value>Japanese yen</value></data>
+  <data name="CurrencyNameTWD" xml:space="preserve"><value>New Taiwan dollar</value></data>
+  <data name="CurrencyNameCNY" xml:space="preserve"><value>Chinese yuan</value></data>
+  <data name="CurrencyLocked" xml:space="preserve"><value>Your currency is fixed once you have financial data.</value></data>
+  <data name="Choose" xml:space="preserve"><value>Choose</value></data>
+  <data name="AmountPerMonth" xml:space="preserve"><value>{0} per month</value></data>
+  <data name="NoLimit" xml:space="preserve"><value>No limit set</value></data>
+  <data name="Budget" xml:space="preserve"><value>Budget</value></data>
+  <data name="Set" xml:space="preserve"><value>Set</value></data>
+  <data name="LocalLedger" xml:space="preserve"><value>Your ledger is stored on this device.</value></data>
+  <data name="ReminderTime" xml:space="preserve"><value>Reminder time</value></data>
+  <data name="DailyReminderOff" xml:space="preserve"><value>Daily reminder is off.</value></data>
+  <data name="NotificationsDisabled" xml:space="preserve"><value>Notifications are off on this device.</value></data>
+  <data name="RemindersUnavailable" xml:space="preserve"><value>This device couldn’t schedule the reminder.</value></data>
+  <data name="ReminderScheduled" xml:space="preserve"><value>Daily reminder at {0:h:mm tt}.</value></data>
+  <data name="ReminderChecking" xml:space="preserve"><value>Checking reminders…</value></data>
+  <data name="EnableNotifications" xml:space="preserve"><value>Enable notifications</value></data>
+  <data name="EnableNotificationsHint" xml:space="preserve"><value>Enable app notifications to get reminders.</value></data>
+  <data name="OpenSettings" xml:space="preserve"><value>Open settings</value></data>
+  <data name="ScheduleFailed" xml:space="preserve"><value>Couldn’t schedule reminder</value></data>
+  <data name="ScheduleFailedHint" xml:space="preserve"><value>The reminder couldn’t be scheduled on this device.</value></data>
+  <data name="EntryExample" xml:space="preserve"><value>e.g. Coffee, part-time pay</value></data>
+  <data name="EntryType" xml:space="preserve"><value>Transaction type</value></data>
+  <data name="EntryName" xml:space="preserve"><value>Transaction name (optional)</value></data>
+  <data name="Category" xml:space="preserve"><value>Category</value></data>
+  <data name="EntryDate" xml:space="preserve"><value>Transaction date</value></data>
+  <data name="LinkedBillEntry" xml:space="preserve"><value>Payment for the bill due on {0:dd/MM/yyyy}.</value></data>
+  <data name="EditEntry" xml:space="preserve"><value>Edit transaction</value></data>
+  <data name="SaveEntry" xml:space="preserve"><value>Save transaction</value></data>
+  <data name="EntryInvalid" xml:space="preserve"><value>Enter a valid amount, category, and date.</value></data>
+  <data name="DeleteEntryPrompt" xml:space="preserve"><value>Delete “{0}” from your ledger?</value></data>
+  <data name="DeleteBillEntryPrompt" xml:space="preserve"><value>Delete “{0}”? The bill will be due again if it’s still on the current schedule.</value></data>
+  <data name="DeleteEntry" xml:space="preserve"><value>Delete transaction</value></data>
+  <data name="Keep" xml:space="preserve"><value>Keep</value></data>
+  <data name="BillExample" xml:space="preserve"><value>e.g. Rent, Netflix</value></data>
+  <data name="DaysExample" xml:space="preserve"><value>e.g. 10</value></data>
+  <data name="DaysBetweenBills" xml:space="preserve"><value>Days between payments</value></data>
+  <data name="DaysHint" xml:space="preserve"><value>Enter 1 to 365 days.</value></data>
+  <data name="BillName" xml:space="preserve"><value>Bill name</value></data>
+  <data name="FirstDueDate" xml:space="preserve"><value>First due date</value></data>
+  <data name="NextDueDate" xml:space="preserve"><value>Next due date</value></data>
+  <data name="Repeat" xml:space="preserve"><value>Repeat</value></data>
+  <data name="EditBill" xml:space="preserve"><value>Edit bill</value></data>
+  <data name="SaveBill" xml:space="preserve"><value>Save bill</value></data>
+  <data name="BillInvalid" xml:space="preserve"><value>Enter a name, valid amount, and due date.</value></data>
+  <data name="DaysInvalid" xml:space="preserve"><value>Choose an interval between 1 and 365 days.</value></data>
+  <data name="MarkPaid" xml:space="preserve"><value>Mark as paid</value></data>
+  <data name="SkipOccurrence" xml:space="preserve"><value>Skip this payment</value></data>
+  <data name="ConfirmPaid" xml:space="preserve"><value>Log {0} as an expense today and move to the next due date?</value></data>
+  <data name="ConfirmSkip" xml:space="preserve"><value>Skip the payment due on {0:dd/MM/yyyy} and move to the next due date?</value></data>
+  <data name="RecordPayment" xml:space="preserve"><value>Log payment</value></data>
+  <data name="ConfirmSkipButton" xml:space="preserve"><value>Skip payment</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="DeleteBill" xml:space="preserve"><value>Delete bill</value></data>
+  <data name="DeleteBillPrompt" xml:space="preserve"><value>Stop tracking future payments for “{0}”?</value></data>
+  <data name="MonthlySpendingLimit" xml:space="preserve"><value>Monthly spending limit</value></data>
+  <data name="DailyBudgetReminder" xml:space="preserve"><value>Daily budget reminder</value></data>
+  <data name="SetMonthlyLimit" xml:space="preserve"><value>Set monthly limit</value></data>
+  <data name="SaveLimit" xml:space="preserve"><value>Save limit</value></data>
+  <data name="LimitInvalid" xml:space="preserve"><value>Enter a limit above zero in your selected currency.</value></data>
+  <data name="DeleteLimit" xml:space="preserve"><value>Delete limit</value></data>
+  <data name="DeleteLimitPrompt" xml:space="preserve"><value>Delete the monthly limit and turn off the daily reminder?</value></data>
+  <data name="SaveErrorTitle" xml:space="preserve"><value>Couldn’t save</value></data>
+  <data name="SaveErrorHint" xml:space="preserve"><value>Check your device storage and try again.</value></data>
+  <data name="WholeAmountExample" xml:space="preserve"><value>e.g. 150</value></data>
+  <data name="DecimalAmountExample" xml:space="preserve"><value>e.g. 25.50</value></data>
+  <data name="Amount" xml:space="preserve"><value>Amount</value></data>
+  <data name="AmountShortcutsHint" xml:space="preserve"><value>K = thousand · M = million</value></data>
+  <data name="AmountShortcutValue" xml:space="preserve"><value>Will save {0}</value></data>
+  <data name="AmountUnitUnits" xml:space="preserve"><value>Units, multiply by one</value></data>
+  <data name="AmountUnitThousands" xml:space="preserve"><value>Thousands, k</value></data>
+  <data name="AmountUnitMillions" xml:space="preserve"><value>Millions, m</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="CategoryFood" xml:space="preserve"><value>Food &amp; drink</value></data>
+  <data name="CategoryTransport" xml:space="preserve"><value>Transport</value></data>
+  <data name="CategoryShopping" xml:space="preserve"><value>Shopping</value></data>
+  <data name="CategoryEntertainment" xml:space="preserve"><value>Entertainment</value></data>
+  <data name="CategoryEducation" xml:space="preserve"><value>Education</value></data>
+  <data name="CategoryHousing" xml:space="preserve"><value>Housing</value></data>
+  <data name="CategoryHealth" xml:space="preserve"><value>Health</value></data>
+  <data name="CategoryOther" xml:space="preserve"><value>Other</value></data>
+  <data name="CategorySalary" xml:space="preserve"><value>Salary</value></data>
+  <data name="CategorySideWork" xml:space="preserve"><value>Side work</value></data>
+  <data name="CategoryGifts" xml:space="preserve"><value>Gifts</value></data>
+  <data name="CategoryBills" xml:space="preserve"><value>Bills</value></data>
+  <data name="BudgetNotificationTitle" xml:space="preserve"><value>Time to check your budget</value></data>
+  <data name="BudgetNotificationBody" xml:space="preserve"><value>Open the app to see what you’ve spent and what’s left for today.</value></data>
+  <data name="NotificationChannel" xml:space="preserve"><value>Daily reminders</value></data>
+  <data name="SavingsGoal" xml:space="preserve"><value>Savings goal</value></data>
+  <data name="SetSavingsGoalShort" xml:space="preserve"><value>Set goal</value></data>
+  <data name="SetSavingsGoal" xml:space="preserve"><value>Set a savings goal</value></data>
+  <data name="EditSavingsGoal" xml:space="preserve"><value>Edit your savings goal</value></data>
+  <data name="SaveSavingsGoal" xml:space="preserve"><value>Save goal</value></data>
+  <data name="SavingsGoalIntro" xml:space="preserve"><value>Set an amount to see how you could break it into smaller contributions.</value></data>
+  <data name="SavingsGoalProgress" xml:space="preserve"><value>Saved {0} / {1}</value></data>
+  <data name="SavingsGoalDate" xml:space="preserve"><value>Target date · {0}</value></data>
+  <data name="SavingsGoalRemaining" xml:space="preserve"><value>{0} left to save</value></data>
+  <data name="SavingsGoalReached" xml:space="preserve"><value>You reached your savings goal!</value></data>
+  <data name="SavingsGoalOverdue" xml:space="preserve"><value>Your target date has passed. Pick a new date to recalculate your contributions.</value></data>
+  <data name="SavingsGoalExample" xml:space="preserve"><value>Try saving {0} at a time over {1} contributions.</value></data>
+  <data name="SavingsGoalOnePayment" xml:space="preserve"><value>Set aside {0} by your target date.</value></data>
+  <data name="SavingsGoalWeekly" xml:space="preserve"><value>Aim for about {0} per week for {1} weeks, starting today.</value></data>
+  <data name="SavingsGoalAction" xml:space="preserve"><value>When income comes in, set aside your contribution and update the amount saved.</value></data>
+  <data name="SavingsGoalTarget" xml:space="preserve"><value>Target amount</value></data>
+  <data name="SavingsGoalSaved" xml:space="preserve"><value>Amount already saved</value></data>
+  <data name="SavingsGoalSavedHint" xml:space="preserve"><value>Leave blank if you’re starting from zero.</value></data>
+  <data name="SavingsGoalAddDate" xml:space="preserve"><value>Add a target date</value></data>
+  <data name="SavingsGoalDateLabel" xml:space="preserve"><value>Target date</value></data>
+  <data name="SavingsGoalTargetInvalid" xml:space="preserve"><value>Enter a target amount greater than zero.</value></data>
+  <data name="SavingsGoalSavedInvalid" xml:space="preserve"><value>Enter a valid amount already saved or leave it blank.</value></data>
+  <data name="SavingsGoalDateInvalid" xml:space="preserve"><value>Choose a target date of today or later.</value></data>
+  <data name="DeleteSavingsGoal" xml:space="preserve"><value>Delete savings goal</value></data>
+  <data name="DeleteSavingsGoalPrompt" xml:space="preserve"><value>Delete the goal and the amount you’ve recorded for it?</value></data>
+  <data name="OpenEntryListAccessibility" xml:space="preserve"><value>{0}, {1}. View transactions</value></data>
+  <data name="LedgerFilters" xml:space="preserve"><value>Filters</value></data>
+  <data name="SpendingAnalysis" xml:space="preserve"><value>Spending analysis</value></data>
+  <data name="ClearFilters" xml:space="preserve"><value>Clear filters</value></data>
+  <data name="TotalIncome" xml:space="preserve"><value>Total income</value></data>
+  <data name="TotalSpending" xml:space="preserve"><value>Total spending</value></data>
+  <data name="AllCategories" xml:space="preserve"><value>All categories</value></data>
+  <data name="FilterRangeHint" xml:space="preserve"><value>Drag either end to filter the range. Tap an amount to enter an exact value.</value></data>
+  <data name="MinimumAmount" xml:space="preserve"><value>Minimum amount</value></data>
+  <data name="MaximumAmount" xml:space="preserve"><value>Maximum amount</value></data>
+  <data name="ApplyFilters" xml:space="preserve"><value>Apply filters</value></data>
+  <data name="FilterAmountInvalid" xml:space="preserve"><value>Enter a valid amount in your selected currency.</value></data>
+  <data name="FilteredAmountRange" xml:space="preserve"><value>{0} to {1}</value></data>
+  <data name="FilteredMinimum" xml:space="preserve"><value>At least {0}</value></data>
+  <data name="FilteredMaximum" xml:space="preserve"><value>Up to {0}</value></data>
+  <data name="NoMatchingEntries" xml:space="preserve"><value>No transactions match these filters.</value></data>
+  <data name="NoMatchingExpenses" xml:space="preserve"><value>No expenses match these filters.</value></data>
+  <data name="NoExpensesThisMonth" xml:space="preserve"><value>No expenses in this month.</value></data>
+  <data name="CategoryGroceries" xml:space="preserve"><value>Groceries</value></data>
+  <data name="CategoryTravel" xml:space="preserve"><value>Travel</value></data>
+  <data name="AmountRange" xml:space="preserve"><value>Amount range</value></data>
+  <data name="AmountBoundAccessibility" xml:space="preserve"><value>{0}, {1}. Tap to enter an exact amount.</value></data>
+  <data name="CategoryRent" xml:space="preserve"><value>Rent</value></data>
+  <data name="CategoryMortgage" xml:space="preserve"><value>Mortgage</value></data>
+  <data name="CategoryFuel" xml:space="preserve"><value>Fuel</value></data>
+  <data name="CategorySubscriptions" xml:space="preserve"><value>Subscriptions</value></data>
+  <data name="CategoryUtilities" xml:space="preserve"><value>Utilities</value></data>
+  <data name="SpendingRent" xml:space="preserve"><value>Rent cost</value></data>
+  <data name="SpendingLiving" xml:space="preserve"><value>Living expenses</value></data>
+  <data name="SpendingLifestyle" xml:space="preserve"><value>Lifestyle</value></data>
+  <data name="SpendingTransport" xml:space="preserve"><value>Transport</value></data>
+  <data name="SpendingUtilities" xml:space="preserve"><value>Utilities &amp; bills</value></data>
+  <data name="SpendingHealthEducation" xml:space="preserve"><value>Health &amp; education</value></data>
+  <data name="SpendingOther" xml:space="preserve"><value>Other spending</value></data>
+  <data name="ChartTotal" xml:space="preserve"><value>Shown total</value></data>
+  <data name="ChartEmptySelection" xml:space="preserve"><value>Include a group or subcategory with spending to see the chart.</value></data>
+  <data name="ChartGroupAccessibility" xml:space="preserve"><value>{0}, {1}, {2}. Expand or collapse subcategories.</value></data>
+  <data name="CustomizeChart" xml:space="preserve"><value>Customize chart</value></data>
+  <data name="ChartCustomizeHint" xml:space="preserve"><value>Include the groups and subcategories you want to count. Tap a group to edit it.</value></data>
+  <data name="ChartInclude" xml:space="preserve"><value>Include {0} in the chart</value></data>
+  <data name="ChartNameHint" xml:space="preserve"><value>Enter the name you want to display.</value></data>
+  <data name="ChartNameInvalid" xml:space="preserve"><value>Enter a name that differs from existing items.</value></data>
+  <data name="AddChartGroup" xml:space="preserve"><value>Add group</value></data>
+  <data name="RenameChartGroup" xml:space="preserve"><value>Rename group</value></data>
+  <data name="AddChartCategory" xml:space="preserve"><value>Add subcategory</value></data>
+  <data name="MoveChartCategory" xml:space="preserve"><value>Move</value></data>
+  <data name="SaveChart" xml:space="preserve"><value>Save</value></data>
+  <data name="SyncAccount" xml:space="preserve"><value>Ledger sync</value></data>
+  <data name="SyncUsername" xml:space="preserve"><value>Username</value></data>
+  <data name="SyncPassword" xml:space="preserve"><value>Password</value></data>
+  <data name="SyncSignIn" xml:space="preserve"><value>Sign in</value></data>
+  <data name="SyncRegister" xml:space="preserve"><value>Create account</value></data>
+  <data name="SyncRegisterHint" xml:space="preserve"><value>Use 3–32 letters, digits or underscores in your username and at least 15 characters in your password.</value></data>
+  <data name="SyncCredentialsInvalid" xml:space="preserve"><value>Check your username and password and try again.</value></data>
+  <data name="SyncUsernameUsed" xml:space="preserve"><value>This username is already taken.</value></data>
+  <data name="SyncAccountMismatch" xml:space="preserve"><value>Sign out before switching to a different account.</value></data>
+  <data name="SyncNow" xml:space="preserve"><value>Sync now</value></data>
+  <data name="SyncComplete" xml:space="preserve"><value>Your ledger is up to date.</value></data>
+  <data name="SyncPending" xml:space="preserve"><value>Changes saved on this device are waiting to sync.</value></data>
+  <data name="SyncExpired" xml:space="preserve"><value>Sign in again to continue syncing.</value></data>
+  <data name="SyncRateLimited" xml:space="preserve"><value>Too many attempts. Wait a minute and try again.</value></data>
+  <data name="SyncFailed" xml:space="preserve"><value>Could not complete the action. Check your connection and try again.</value></data>
+  <data name="SyncCopyDevice" xml:space="preserve"><value>Copy device ledger</value></data>
+  <data name="SyncCopyHint" xml:space="preserve"><value>Copy the ledger you used while signed out to this account. The original stays on your device.</value></data>
+  <data name="SyncDeviceEmpty" xml:space="preserve"><value>The ledger used while signed out is empty.</value></data>
+  <data name="SyncConflict" xml:space="preserve"><value>The device and server ledgers have different versions.</value></data>
+  <data name="SyncUseDevice" xml:space="preserve"><value>Use device copy</value></data>
+  <data name="SyncUseServer" xml:space="preserve"><value>Use server copy</value></data>
+  <data name="SyncReplaceServer" xml:space="preserve"><value>The device copy will replace the ledger on the server.</value></data>
+  <data name="SyncReplaceDevice" xml:space="preserve"><value>The server copy will replace the ledger and any unsynced changes on this device.</value></data>
+  <data name="SyncSignOut" xml:space="preserve"><value>Sign out</value></data>
+  <data name="SyncSignOutHint" xml:space="preserve"><value>Unsynced changes will stay on this device. Sign in again to sync them later.</value></data>
+  <data name="SyncDeleteAccount" xml:space="preserve"><value>Delete account</value></data>
+  <data name="SyncDeleteHint" xml:space="preserve"><value>This permanently deletes your account and synchronized ledger. Enter your password to confirm.</value></data>
+  <data name="SyncDeleted" xml:space="preserve"><value>Your account and synchronized ledger were deleted.</value></data>
+  <data name="ProfileTitle" xml:space="preserve"><value>Optional profile</value></data>
+  <data name="ProfilePurpose" xml:space="preserve"><value>You can skip both questions. Your answers help us summarize spending by region and age group each quarter.</value></data>
+  <data name="ProfileAgeBand" xml:space="preserve"><value>Age group</value></data>
+  <data name="ProfileProvince" xml:space="preserve"><value>Province or city of residence in Vietnam</value></data>
+  <data name="ProfileNoAnswer" xml:space="preserve"><value>Prefer not to answer</value></data>
+  <data name="ProfileUnder18" xml:space="preserve"><value>Under 18</value></data>
+  <data name="ProfileContinue" xml:space="preserve"><value>Save and continue</value></data>
+  <data name="ProfileSave" xml:space="preserve"><value>Save profile</value></data>
+  <data name="ProfileSkip" xml:space="preserve"><value>Skip</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>Optional profile saved.</value></data>
+  <data name="PeriodReports" xml:space="preserve"><value>Quarterly and annual reports</value></data>
+  <data name="ReportQuarter" xml:space="preserve"><value>Quarterly</value></data>
+  <data name="ReportYear" xml:space="preserve"><value>Annually</value></data>
+  <data name="ReportPeriod" xml:space="preserve"><value>Report period</value></data>
+  <data name="ReportQuarterTitle" xml:space="preserve"><value>Q{0} · {1}</value></data>
+  <data name="ReportPrevious" xml:space="preserve"><value>Previous period</value></data>
+  <data name="ReportNext" xml:space="preserve"><value>Next period</value></data>
+  <data name="ReportNet" xml:space="preserve"><value>Net income</value></data>
+  <data name="ReportTopExpense" xml:space="preserve"><value>Top spending category</value></data>
+  <data name="ReportGoals" xml:space="preserve"><value>Goals for this period</value></data>
+  <data name="ReportIncomeGoal" xml:space="preserve"><value>Income goal</value></data>
+  <data name="ReportExpenseGoal" xml:space="preserve"><value>Spending limit</value></data>
+  <data name="ReportIncomeDifference" xml:space="preserve"><value>Actual income minus goal</value></data>
+  <data name="ReportExpenseDifference" xml:space="preserve"><value>Actual spending minus limit</value></data>
+  <data name="ReportGoalHint" xml:space="preserve"><value>Leave a field blank to clear it or skip setting it.</value></data>
+  <data name="ReportGoalInvalid" xml:space="preserve"><value>Enter a valid amount or leave it blank.</value></data>
+  <data name="ReportCompare" xml:space="preserve"><value>Compare with the community</value></data>
+  <data name="ReportSharingHint" xml:space="preserve"><value>You can let us use synced transactions for aggregate statistics. Community reports show group figures in the same currency. Your choice takes effect after syncing.</value></data>
+  <data name="ReportOptIn" xml:space="preserve"><value>Contribute to statistics</value></data>
+  <data name="ReportOptOut" xml:space="preserve"><value>Stop contributing to statistics</value></data>
+  <data name="ReportLoading" xml:space="preserve"><value>Loading community figures…</value></data>
+  <data name="ReportNotEnoughData" xml:space="preserve"><value>Too few participating accounts recorded transactions in this currency and period.</value></data>
+  <data name="ReportSample" xml:space="preserve"><value>{0} participating accounts with activity · {1}</value></data>
+  <data name="ReportYou" xml:space="preserve"><value>Yours</value></data>
+  <data name="ReportMean" xml:space="preserve"><value>Mean per account</value></data>
+  <data name="ReportMedian" xml:space="preserve"><value>Median</value></data>
+  <data name="ReportCommonIncome" xml:space="preserve"><value>Most common income source · {0}</value></data>
+  <data name="ReportCommonExpense" xml:space="preserve"><value>Most common expense category · {0}</value></data>
+  <data name="ReportFocus" xml:space="preserve"><value>{0} · You {1} · Mean {2}</value></data>
+  <data name="ReportFocusHeading" xml:space="preserve"><value>Health and learning spending</value></data>
+  <data name="HouseholdOwner" xml:space="preserve"><value>Account owner</value></data>
+  <data name="HouseholdContributor" xml:space="preserve"><value>Transaction contributor</value></data>
+  <data name="HouseholdJoin" xml:space="preserve"><value>Join a household ledger</value></data>
+  <data name="HouseholdDevices" xml:space="preserve"><value>Shared devices</value></data>
+  <data name="HouseholdInvite" xml:space="preserve"><value>Create invite code</value></data>
+  <data name="HouseholdInviteHint" xml:space="preserve"><value>Each code works once within 15 minutes. Invited devices can view the ledger and add transactions.</value></data>
+  <data name="HouseholdCode" xml:space="preserve"><value>Invite code</value></data>
+  <data name="HouseholdDeviceName" xml:space="preserve"><value>Device name</value></data>
+  <data name="HouseholdInvalidCode" xml:space="preserve"><value>Check the device name and make sure the invite code is still valid.</value></data>
+  <data name="HouseholdEmpty" xml:space="preserve"><value>No invited devices yet.</value></data>
+  <data name="HouseholdRevoke" xml:space="preserve"><value>Revoke access</value></data>
+  <data name="HouseholdRevokeHint" xml:space="preserve"><value>Revoke ledger access for “{0}”?</value></data>
+  <data name="HouseholdCopyCode" xml:space="preserve"><value>Copy code</value></data>
+  <data name="HouseholdRevoked" xml:space="preserve"><value>This device’s access to the shared ledger has ended.</value></data>
+  <data name="HouseholdPassword" xml:space="preserve"><value>Change owner password</value></data>
+  <data name="HouseholdPasswordHint" xml:space="preserve"><value>Changing your password signs out other owner sessions and cancels any pending invite.</value></data>
+  <data name="HouseholdCurrentPassword" xml:space="preserve"><value>Current password</value></data>
+  <data name="HouseholdNewPassword" xml:space="preserve"><value>New password</value></data>
+  <data name="HouseholdPasswordInvalid" xml:space="preserve"><value>Enter a different password with at least 15 characters.</value></data>
+  <data name="HouseholdPasswordChanged" xml:space="preserve"><value>Owner password changed and other owner sessions ended.</value></data>
+</root>

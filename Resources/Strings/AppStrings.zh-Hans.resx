@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AppName" xml:space="preserve"><value>收支管理</value></data>
+  <data name="TabOverview" xml:space="preserve"><value>概览</value></data>
+  <data name="TabLedger" xml:space="preserve"><value>账本</value></data>
+  <data name="TabBills" xml:space="preserve"><value>账单</value></data>
+  <data name="Settings" xml:space="preserve"><value>设置</value></data>
+  <data name="SelectedOption" xml:space="preserve"><value>{0}，已选中</value></data>
+  <data name="LedgerLoadError" xml:space="preserve"><value>无法打开账本。请重启应用后重试。</value></data>
+  <data name="MonthBadge" xml:space="preserve"><value>{0:yyyy年M月}</value></data>
+  <data name="OverviewHeading" xml:space="preserve"><value>按自己的方式管钱</value></data>
+  <data name="OverviewSubtitle" xml:space="preserve"><value>了解钱花在了哪里，为想做的事存钱。</value></data>
+  <data name="Income" xml:space="preserve"><value>收入</value></data>
+  <data name="Expenses" xml:space="preserve"><value>支出</value></data>
+  <data name="EntryIncome" xml:space="preserve"><value>收入</value></data>
+  <data name="EntryExpense" xml:space="preserve"><value>支出</value></data>
+  <data name="UpcomingBills" xml:space="preserve"><value>待付账单</value></data>
+  <data name="ViewSchedule" xml:space="preserve"><value>查看计划</value></data>
+  <data name="NoBills" xml:space="preserve"><value>暂无账单</value></data>
+  <data name="AddBillExamples" xml:space="preserve"><value>添加房租、订阅费等定期付款。</value></data>
+  <data name="AddBill" xml:space="preserve"><value>添加账单</value></data>
+  <data name="AddEntry" xml:space="preserve"><value>添加交易</value></data>
+  <data name="MonthlyNet" xml:space="preserve"><value>本月结余</value></data>
+  <data name="NetExplainer" xml:space="preserve"><value>收入减去支出</value></data>
+  <data name="MonthlyLimit" xml:space="preserve"><value>月度支出上限</value></data>
+  <data name="Edit" xml:space="preserve"><value>编辑</value></data>
+  <data name="SetLimitShort" xml:space="preserve"><value>设置上限</value></data>
+  <data name="SetLimitHint" xml:space="preserve"><value>设置上限后，可查看今天还能花多少钱。</value></data>
+  <data name="OverBudget" xml:space="preserve"><value>已超出上限 {0}</value></data>
+  <data name="BudgetUsed" xml:space="preserve"><value>已达到支出上限</value></data>
+  <data name="BudgetWarning" xml:space="preserve"><value>已用掉上限的 80% 或更多</value></data>
+  <data name="BudgetRemaining" xml:space="preserve"><value>距离上限还剩 {0}</value></data>
+  <data name="BudgetDailyDetail" xml:space="preserve"><value>按含今天在内的 {0} 天平均分配。</value></data>
+  <data name="BudgetLastDayDetail" xml:space="preserve"><value>今天是本月最后一天。</value></data>
+  <data name="BillShortfall" xml:space="preserve"><value>计入未付账单后，将超出上限 {0}。</value></data>
+  <data name="BillReserve" xml:space="preserve"><value>已为未付账单预留 {0}。</value></data>
+  <data name="DailyAllowance" xml:space="preserve"><value>每日可用金额</value></data>
+  <data name="MonthHeading" xml:space="preserve"><value>{0:yyyy年M月}</value></data>
+  <data name="PreviousMonth" xml:space="preserve"><value>上个月</value></data>
+  <data name="NextMonth" xml:space="preserve"><value>下个月</value></data>
+  <data name="AllEntries" xml:space="preserve"><value>全部</value></data>
+  <data name="NoEntriesThisMonth" xml:space="preserve"><value>本月没有交易。</value></data>
+  <data name="Today" xml:space="preserve"><value>今天</value></data>
+  <data name="LedgerHeading" xml:space="preserve"><value>账本</value></data>
+  <data name="NewEntry" xml:space="preserve"><value>添加交易</value></data>
+  <data name="EditEntryAccessibility" xml:space="preserve"><value>{0}，{1}。编辑交易</value></data>
+  <data name="BillSchedule" xml:space="preserve"><value>账单计划</value></data>
+  <data name="EmptyBillSchedule" xml:space="preserve"><value>暂无付款计划</value></data>
+  <data name="EmptyBillScheduleHint" xml:space="preserve"><value>输入首次到期日，应用会按所选周期计算之后的日期。</value></data>
+  <data name="Overdue" xml:space="preserve"><value>已逾期</value></data>
+  <data name="DueToday" xml:space="preserve"><value>今天到期</value></data>
+  <data name="Upcoming" xml:space="preserve"><value>即将到期</value></data>
+  <data name="Add" xml:space="preserve"><value>添加</value></data>
+  <data name="OpenBillAccessibility" xml:space="preserve"><value>{0}，{1}，{2}。打开账单</value></data>
+  <data name="Weekly" xml:space="preserve"><value>每周</value></data>
+  <data name="Monthly" xml:space="preserve"><value>每月</value></data>
+  <data name="Yearly" xml:space="preserve"><value>每年</value></data>
+  <data name="EveryDays" xml:space="preserve"><value>每 {0} 天</value></data>
+  <data name="EveryDay" xml:space="preserve"><value>每天</value></data>
+  <data name="CustomDays" xml:space="preserve"><value>自定义间隔</value></data>
+  <data name="Language" xml:space="preserve"><value>语言</value></data>
+  <data name="Currency" xml:space="preserve"><value>币种</value></data>
+  <data name="CurrencyNameVND" xml:space="preserve"><value>越南盾</value></data>
+  <data name="CurrencyNameUSD" xml:space="preserve"><value>美元</value></data>
+  <data name="CurrencyNameAUD" xml:space="preserve"><value>澳元</value></data>
+  <data name="CurrencyNameCAD" xml:space="preserve"><value>加元</value></data>
+  <data name="CurrencyNameSGD" xml:space="preserve"><value>新加坡元</value></data>
+  <data name="CurrencyNameGBP" xml:space="preserve"><value>英镑</value></data>
+  <data name="CurrencyNameEUR" xml:space="preserve"><value>欧元</value></data>
+  <data name="CurrencyNameKRW" xml:space="preserve"><value>韩元</value></data>
+  <data name="CurrencyNameJPY" xml:space="preserve"><value>日元</value></data>
+  <data name="CurrencyNameTWD" xml:space="preserve"><value>新台币</value></data>
+  <data name="CurrencyNameCNY" xml:space="preserve"><value>人民币</value></data>
+  <data name="CurrencyLocked" xml:space="preserve"><value>记录财务数据后，币种将无法更改。</value></data>
+  <data name="Choose" xml:space="preserve"><value>选择</value></data>
+  <data name="AmountPerMonth" xml:space="preserve"><value>每月 {0}</value></data>
+  <data name="NoLimit" xml:space="preserve"><value>未设置上限</value></data>
+  <data name="Budget" xml:space="preserve"><value>预算</value></data>
+  <data name="Set" xml:space="preserve"><value>设置</value></data>
+  <data name="LocalLedger" xml:space="preserve"><value>账本保存在此设备上。</value></data>
+  <data name="ReminderTime" xml:space="preserve"><value>提醒时间</value></data>
+  <data name="DailyReminderOff" xml:space="preserve"><value>每日提醒已关闭。</value></data>
+  <data name="NotificationsDisabled" xml:space="preserve"><value>此设备上的应用通知已关闭。</value></data>
+  <data name="RemindersUnavailable" xml:space="preserve"><value>无法在此设备上安排提醒。</value></data>
+  <data name="ReminderScheduled" xml:space="preserve"><value>每天 {0:HH:mm} 提醒。</value></data>
+  <data name="ReminderChecking" xml:space="preserve"><value>正在检查提醒…</value></data>
+  <data name="EnableNotifications" xml:space="preserve"><value>开启通知</value></data>
+  <data name="EnableNotificationsHint" xml:space="preserve"><value>请开启应用通知以接收提醒。</value></data>
+  <data name="OpenSettings" xml:space="preserve"><value>打开设置</value></data>
+  <data name="ScheduleFailed" xml:space="preserve"><value>无法安排提醒</value></data>
+  <data name="ScheduleFailedHint" xml:space="preserve"><value>无法在此设备上安排提醒。</value></data>
+  <data name="EntryExample" xml:space="preserve"><value>例如：咖啡、兼职收入</value></data>
+  <data name="EntryType" xml:space="preserve"><value>交易类型</value></data>
+  <data name="EntryName" xml:space="preserve"><value>交易名称（选填）</value></data>
+  <data name="Category" xml:space="preserve"><value>类别</value></data>
+  <data name="EntryDate" xml:space="preserve"><value>交易日期</value></data>
+  <data name="LinkedBillEntry" xml:space="preserve"><value>这笔款项对应 {0:d} 到期的账单。</value></data>
+  <data name="EditEntry" xml:space="preserve"><value>编辑交易</value></data>
+  <data name="SaveEntry" xml:space="preserve"><value>保存交易</value></data>
+  <data name="EntryInvalid" xml:space="preserve"><value>请输入有效的金额、类别和日期。</value></data>
+  <data name="DeleteEntryPrompt" xml:space="preserve"><value>要从账本中删除“{0}”吗？</value></data>
+  <data name="DeleteBillEntryPrompt" xml:space="preserve"><value>要删除“{0}”吗？如果该账单仍在当前计划中，它会恢复为待付款。</value></data>
+  <data name="DeleteEntry" xml:space="preserve"><value>删除交易</value></data>
+  <data name="Keep" xml:space="preserve"><value>保留</value></data>
+  <data name="BillExample" xml:space="preserve"><value>例如：房租、Netflix</value></data>
+  <data name="DaysExample" xml:space="preserve"><value>例如：10</value></data>
+  <data name="DaysBetweenBills" xml:space="preserve"><value>付款间隔（天）</value></data>
+  <data name="DaysHint" xml:space="preserve"><value>请输入 1 到 365 天。</value></data>
+  <data name="BillName" xml:space="preserve"><value>账单名称</value></data>
+  <data name="FirstDueDate" xml:space="preserve"><value>首次到期日</value></data>
+  <data name="NextDueDate" xml:space="preserve"><value>下次到期日</value></data>
+  <data name="Repeat" xml:space="preserve"><value>重复</value></data>
+  <data name="EditBill" xml:space="preserve"><value>编辑账单</value></data>
+  <data name="SaveBill" xml:space="preserve"><value>保存账单</value></data>
+  <data name="BillInvalid" xml:space="preserve"><value>请输入名称、有效金额和到期日。</value></data>
+  <data name="DaysInvalid" xml:space="preserve"><value>请选择 1 到 365 天的间隔。</value></data>
+  <data name="MarkPaid" xml:space="preserve"><value>标记为已付</value></data>
+  <data name="SkipOccurrence" xml:space="preserve"><value>跳过本次付款</value></data>
+  <data name="ConfirmPaid" xml:space="preserve"><value>要记入今天的支出 {0}，并改为下一个到期日吗？</value></data>
+  <data name="ConfirmSkip" xml:space="preserve"><value>要跳过 {0:d} 到期的付款，并改为下一个到期日吗？</value></data>
+  <data name="RecordPayment" xml:space="preserve"><value>记录付款</value></data>
+  <data name="ConfirmSkipButton" xml:space="preserve"><value>跳过付款</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="DeleteBill" xml:space="preserve"><value>删除账单</value></data>
+  <data name="DeleteBillPrompt" xml:space="preserve"><value>要停止跟踪“{0}”的后续付款吗？</value></data>
+  <data name="MonthlySpendingLimit" xml:space="preserve"><value>月度支出上限</value></data>
+  <data name="DailyBudgetReminder" xml:space="preserve"><value>每日预算提醒</value></data>
+  <data name="SetMonthlyLimit" xml:space="preserve"><value>设置月度上限</value></data>
+  <data name="SaveLimit" xml:space="preserve"><value>保存上限</value></data>
+  <data name="LimitInvalid" xml:space="preserve"><value>请使用所选币种输入大于 0 的上限。</value></data>
+  <data name="DeleteLimit" xml:space="preserve"><value>删除上限</value></data>
+  <data name="DeleteLimitPrompt" xml:space="preserve"><value>要删除月度上限并关闭每日提醒吗？</value></data>
+  <data name="SaveErrorTitle" xml:space="preserve"><value>无法保存</value></data>
+  <data name="SaveErrorHint" xml:space="preserve"><value>请检查设备存储空间后重试。</value></data>
+  <data name="WholeAmountExample" xml:space="preserve"><value>例如：150</value></data>
+  <data name="DecimalAmountExample" xml:space="preserve"><value>例如：25.50</value></data>
+  <data name="Amount" xml:space="preserve"><value>金额</value></data>
+  <data name="AmountShortcutsHint" xml:space="preserve"><value>K = 千 · M = 百万</value></data>
+  <data name="AmountShortcutValue" xml:space="preserve"><value>将保存为 {0}</value></data>
+  <data name="AmountUnitUnits" xml:space="preserve"><value>基本单位，乘以 1</value></data>
+  <data name="AmountUnitThousands" xml:space="preserve"><value>千，k</value></data>
+  <data name="AmountUnitMillions" xml:space="preserve"><value>百万，m</value></data>
+  <data name="Close" xml:space="preserve"><value>关闭</value></data>
+  <data name="Delete" xml:space="preserve"><value>删除</value></data>
+  <data name="CategoryFood" xml:space="preserve"><value>餐饮</value></data>
+  <data name="CategoryTransport" xml:space="preserve"><value>交通</value></data>
+  <data name="CategoryShopping" xml:space="preserve"><value>购物</value></data>
+  <data name="CategoryEntertainment" xml:space="preserve"><value>娱乐</value></data>
+  <data name="CategoryEducation" xml:space="preserve"><value>教育</value></data>
+  <data name="CategoryHousing" xml:space="preserve"><value>住房</value></data>
+  <data name="CategoryHealth" xml:space="preserve"><value>医疗健康</value></data>
+  <data name="CategoryOther" xml:space="preserve"><value>其他</value></data>
+  <data name="CategorySalary" xml:space="preserve"><value>工资</value></data>
+  <data name="CategorySideWork" xml:space="preserve"><value>兼职</value></data>
+  <data name="CategoryGifts" xml:space="preserve"><value>礼物</value></data>
+  <data name="CategoryBills" xml:space="preserve"><value>账单</value></data>
+  <data name="BudgetNotificationTitle" xml:space="preserve"><value>到查看预算的时间了</value></data>
+  <data name="BudgetNotificationBody" xml:space="preserve"><value>打开应用，查看今天已花和还能花的金额。</value></data>
+  <data name="NotificationChannel" xml:space="preserve"><value>每日提醒</value></data>
+  <data name="SavingsGoal" xml:space="preserve"><value>储蓄目标</value></data>
+  <data name="SetSavingsGoalShort" xml:space="preserve"><value>设置目标</value></data>
+  <data name="SetSavingsGoal" xml:space="preserve"><value>设置储蓄目标</value></data>
+  <data name="EditSavingsGoal" xml:space="preserve"><value>编辑储蓄目标</value></data>
+  <data name="SaveSavingsGoal" xml:space="preserve"><value>保存目标</value></data>
+  <data name="SavingsGoalIntro" xml:space="preserve"><value>设置目标金额，查看可以怎样分次存入。</value></data>
+  <data name="SavingsGoalProgress" xml:space="preserve"><value>已存 {0} / {1}</value></data>
+  <data name="SavingsGoalDate" xml:space="preserve"><value>目标日期 · {0}</value></data>
+  <data name="SavingsGoalRemaining" xml:space="preserve"><value>还需存 {0}</value></data>
+  <data name="SavingsGoalReached" xml:space="preserve"><value>你已达成储蓄目标！</value></data>
+  <data name="SavingsGoalOverdue" xml:space="preserve"><value>目标日期已过。请选择新日期以重新计算每次要存的金额。</value></data>
+  <data name="SavingsGoalExample" xml:space="preserve"><value>可以分 {1} 次存入，每次存 {0}。</value></data>
+  <data name="SavingsGoalOnePayment" xml:space="preserve"><value>在目标日期前存下 {0}。</value></data>
+  <data name="SavingsGoalWeekly" xml:space="preserve"><value>从今天起，连续 {1} 周每周存约 {0}。</value></data>
+  <data name="SavingsGoalAction" xml:space="preserve"><value>收到收入时，留出要存的金额，并更新已存金额。</value></data>
+  <data name="SavingsGoalTarget" xml:space="preserve"><value>目标金额</value></data>
+  <data name="SavingsGoalSaved" xml:space="preserve"><value>已存金额</value></data>
+  <data name="SavingsGoalSavedHint" xml:space="preserve"><value>从零开始时可留空。</value></data>
+  <data name="SavingsGoalAddDate" xml:space="preserve"><value>添加目标日期</value></data>
+  <data name="SavingsGoalDateLabel" xml:space="preserve"><value>目标日期</value></data>
+  <data name="SavingsGoalTargetInvalid" xml:space="preserve"><value>请输入大于 0 的目标金额。</value></data>
+  <data name="SavingsGoalSavedInvalid" xml:space="preserve"><value>请输入有效的已存金额，或留空。</value></data>
+  <data name="SavingsGoalDateInvalid" xml:space="preserve"><value>请选择今天或之后的日期。</value></data>
+  <data name="DeleteSavingsGoal" xml:space="preserve"><value>删除储蓄目标</value></data>
+  <data name="DeleteSavingsGoalPrompt" xml:space="preserve"><value>要删除目标及为该目标记录的已存金额吗？</value></data>
+  <data name="OpenEntryListAccessibility" xml:space="preserve"><value>{0}，{1}。查看交易</value></data>
+  <data name="LedgerFilters" xml:space="preserve"><value>筛选</value></data>
+  <data name="SpendingAnalysis" xml:space="preserve"><value>支出分析</value></data>
+  <data name="ClearFilters" xml:space="preserve"><value>清除筛选</value></data>
+  <data name="TotalIncome" xml:space="preserve"><value>总收入</value></data>
+  <data name="TotalSpending" xml:space="preserve"><value>总支出</value></data>
+  <data name="AllCategories" xml:space="preserve"><value>所有类别</value></data>
+  <data name="FilterRangeHint" xml:space="preserve"><value>拖动任一端点筛选范围。点按金额可输入精确数值。</value></data>
+  <data name="MinimumAmount" xml:space="preserve"><value>最低金额</value></data>
+  <data name="MaximumAmount" xml:space="preserve"><value>最高金额</value></data>
+  <data name="ApplyFilters" xml:space="preserve"><value>应用筛选</value></data>
+  <data name="FilterAmountInvalid" xml:space="preserve"><value>请使用所选币种输入有效金额。</value></data>
+  <data name="FilteredAmountRange" xml:space="preserve"><value>{0} 至 {1}</value></data>
+  <data name="FilteredMinimum" xml:space="preserve"><value>至少 {0}</value></data>
+  <data name="FilteredMaximum" xml:space="preserve"><value>最多 {0}</value></data>
+  <data name="NoMatchingEntries" xml:space="preserve"><value>没有符合筛选条件的交易。</value></data>
+  <data name="NoMatchingExpenses" xml:space="preserve"><value>没有符合筛选条件的支出。</value></data>
+  <data name="NoExpensesThisMonth" xml:space="preserve"><value>本月没有支出。</value></data>
+  <data name="CategoryGroceries" xml:space="preserve"><value>食品杂货</value></data>
+  <data name="CategoryTravel" xml:space="preserve"><value>旅行</value></data>
+  <data name="AmountRange" xml:space="preserve"><value>金额范围</value></data>
+  <data name="AmountBoundAccessibility" xml:space="preserve"><value>{0}，{1}。点按以输入精确金额。</value></data>
+  <data name="CategoryRent" xml:space="preserve"><value>房租</value></data>
+  <data name="CategoryMortgage" xml:space="preserve"><value>房贷</value></data>
+  <data name="CategoryFuel" xml:space="preserve"><value>燃油费</value></data>
+  <data name="CategorySubscriptions" xml:space="preserve"><value>订阅费</value></data>
+  <data name="CategoryUtilities" xml:space="preserve"><value>水电网费</value></data>
+  <data name="SpendingRent" xml:space="preserve"><value>住房费用</value></data>
+  <data name="SpendingLiving" xml:space="preserve"><value>生活开支</value></data>
+  <data name="SpendingLifestyle" xml:space="preserve"><value>休闲生活</value></data>
+  <data name="SpendingTransport" xml:space="preserve"><value>交通开支</value></data>
+  <data name="SpendingUtilities" xml:space="preserve"><value>公用事业费和账单</value></data>
+  <data name="SpendingHealthEducation" xml:space="preserve"><value>医疗与教育</value></data>
+  <data name="SpendingOther" xml:space="preserve"><value>其他开支</value></data>
+  <data name="ChartTotal" xml:space="preserve"><value>图表所示合计</value></data>
+  <data name="ChartEmptySelection" xml:space="preserve"><value>纳入有支出的分组或子类别即可显示图表。</value></data>
+  <data name="ChartGroupAccessibility" xml:space="preserve"><value>{0}，{1}，{2}。展开或收起子类别。</value></data>
+  <data name="CustomizeChart" xml:space="preserve"><value>自定义图表</value></data>
+  <data name="ChartCustomizeHint" xml:space="preserve"><value>选择要纳入统计的分组和子类别。点按分组可编辑。</value></data>
+  <data name="ChartInclude" xml:space="preserve"><value>将“{0}”纳入图表</value></data>
+  <data name="ChartNameHint" xml:space="preserve"><value>输入要显示的名称。</value></data>
+  <data name="ChartNameInvalid" xml:space="preserve"><value>请输入与现有项目不同的名称。</value></data>
+  <data name="AddChartGroup" xml:space="preserve"><value>添加分组</value></data>
+  <data name="RenameChartGroup" xml:space="preserve"><value>重命名分组</value></data>
+  <data name="AddChartCategory" xml:space="preserve"><value>添加子类别</value></data>
+  <data name="MoveChartCategory" xml:space="preserve"><value>移动</value></data>
+  <data name="SaveChart" xml:space="preserve"><value>保存</value></data>
+  <data name="SyncAccount" xml:space="preserve"><value>账本同步</value></data>
+  <data name="SyncUsername" xml:space="preserve"><value>用户名</value></data>
+  <data name="SyncPassword" xml:space="preserve"><value>密码</value></data>
+  <data name="SyncSignIn" xml:space="preserve"><value>登录</value></data>
+  <data name="SyncRegister" xml:space="preserve"><value>创建账户</value></data>
+  <data name="SyncRegisterHint" xml:space="preserve"><value>用户名须为 3–32 个英文字母、数字或下划线，密码至少为 15 个字符。</value></data>
+  <data name="SyncCredentialsInvalid" xml:space="preserve"><value>请检查用户名和密码后重试。</value></data>
+  <data name="SyncUsernameUsed" xml:space="preserve"><value>此用户名已被使用。</value></data>
+  <data name="SyncAccountMismatch" xml:space="preserve"><value>切换到其他账户前，请先退出登录。</value></data>
+  <data name="SyncNow" xml:space="preserve"><value>立即同步</value></data>
+  <data name="SyncComplete" xml:space="preserve"><value>账本已是最新版本。</value></data>
+  <data name="SyncPending" xml:space="preserve"><value>保存在此设备上的更改正在等待同步。</value></data>
+  <data name="SyncExpired" xml:space="preserve"><value>请重新登录以继续同步。</value></data>
+  <data name="SyncRateLimited" xml:space="preserve"><value>尝试次数过多。请等待一分钟后重试。</value></data>
+  <data name="SyncFailed" xml:space="preserve"><value>未能完成操作。请检查网络连接后重试。</value></data>
+  <data name="SyncCopyDevice" xml:space="preserve"><value>复制设备账本</value></data>
+  <data name="SyncCopyHint" xml:space="preserve"><value>将未登录时使用的账本复制到此账户。原账本会保留在设备上。</value></data>
+  <data name="SyncDeviceEmpty" xml:space="preserve"><value>未登录时使用的账本为空。</value></data>
+  <data name="SyncConflict" xml:space="preserve"><value>设备账本与服务器账本的版本不同。</value></data>
+  <data name="SyncUseDevice" xml:space="preserve"><value>使用设备版本</value></data>
+  <data name="SyncUseServer" xml:space="preserve"><value>使用服务器版本</value></data>
+  <data name="SyncReplaceServer" xml:space="preserve"><value>设备账本将替换服务器上的账本。</value></data>
+  <data name="SyncReplaceDevice" xml:space="preserve"><value>服务器账本将替换此设备上的账本及所有尚未同步的更改。</value></data>
+  <data name="SyncSignOut" xml:space="preserve"><value>退出登录</value></data>
+  <data name="SyncSignOutHint" xml:space="preserve"><value>尚未同步的更改会保留在此设备上。之后可重新登录以同步。</value></data>
+  <data name="SyncDeleteAccount" xml:space="preserve"><value>删除账户</value></data>
+  <data name="SyncDeleteHint" xml:space="preserve"><value>此操作将永久删除账户及已同步的账本。请输入密码确认。</value></data>
+  <data name="SyncDeleted" xml:space="preserve"><value>账户和已同步的账本已删除。</value></data>
+  <data name="ProfileTitle" xml:space="preserve"><value>选填资料</value></data>
+  <data name="ProfilePurpose" xml:space="preserve"><value>两道题都可以跳过。你的回答用于按地区和年龄段汇总每季度的支出。</value></data>
+  <data name="ProfileAgeBand" xml:space="preserve"><value>年龄段</value></data>
+  <data name="ProfileProvince" xml:space="preserve"><value>在越南居住的省或市</value></data>
+  <data name="ProfileNoAnswer" xml:space="preserve"><value>不愿回答</value></data>
+  <data name="ProfileUnder18" xml:space="preserve"><value>未满 18 岁</value></data>
+  <data name="ProfileContinue" xml:space="preserve"><value>保存并继续</value></data>
+  <data name="ProfileSave" xml:space="preserve"><value>保存资料</value></data>
+  <data name="ProfileSkip" xml:space="preserve"><value>跳过</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>已保存选填资料。</value></data>
+  <data name="PeriodReports" xml:space="preserve"><value>季度和年度报告</value></data>
+  <data name="ReportQuarter" xml:space="preserve"><value>按季度</value></data>
+  <data name="ReportYear" xml:space="preserve"><value>按年度</value></data>
+  <data name="ReportPeriod" xml:space="preserve"><value>报告期间</value></data>
+  <data name="ReportQuarterTitle" xml:space="preserve"><value>{1}年第{0}季度</value></data>
+  <data name="ReportPrevious" xml:space="preserve"><value>上一期</value></data>
+  <data name="ReportNext" xml:space="preserve"><value>下一期</value></data>
+  <data name="ReportNet" xml:space="preserve"><value>收支差额</value></data>
+  <data name="ReportTopExpense" xml:space="preserve"><value>支出最多的类别</value></data>
+  <data name="ReportGoals" xml:space="preserve"><value>本期目标</value></data>
+  <data name="ReportIncomeGoal" xml:space="preserve"><value>收入目标</value></data>
+  <data name="ReportExpenseGoal" xml:space="preserve"><value>支出上限</value></data>
+  <data name="ReportIncomeDifference" xml:space="preserve"><value>实际收入减去目标</value></data>
+  <data name="ReportExpenseDifference" xml:space="preserve"><value>实际支出减去上限</value></data>
+  <data name="ReportGoalHint" xml:space="preserve"><value>不设置或清除某项目标时，请留空。</value></data>
+  <data name="ReportGoalInvalid" xml:space="preserve"><value>请输入有效金额或留空。</value></data>
+  <data name="ReportCompare" xml:space="preserve"><value>与社区比较</value></data>
+  <data name="ReportSharingHint" xml:space="preserve"><value>你可以允许已同步的交易用于汇总统计。社区报告只显示同币种群体的汇总数据。 同步后生效。</value></data>
+  <data name="ReportOptIn" xml:space="preserve"><value>允许贡献数据</value></data>
+  <data name="ReportOptOut" xml:space="preserve"><value>停止贡献数据</value></data>
+  <data name="ReportLoading" xml:space="preserve"><value>正在加载社区数据…</value></data>
+  <data name="ReportNotEnoughData" xml:space="preserve"><value>本期使用此币种记录交易的参与账户太少。</value></data>
+  <data name="ReportSample" xml:space="preserve"><value>本期有交易的参与账户 {0} 个 · {1}</value></data>
+  <data name="ReportYou" xml:space="preserve"><value>你的金额</value></data>
+  <data name="ReportMean" xml:space="preserve"><value>每账户平均值</value></data>
+  <data name="ReportMedian" xml:space="preserve"><value>中位数</value></data>
+  <data name="ReportCommonIncome" xml:space="preserve"><value>最常见的收入来源 · {0}</value></data>
+  <data name="ReportCommonExpense" xml:space="preserve"><value>最常见的支出类别 · {0}</value></data>
+  <data name="ReportFocus" xml:space="preserve"><value>{0} · 你 {1} · 平均 {2}</value></data>
+  <data name="ReportFocusHeading" xml:space="preserve"><value>健康和学习支出</value></data>
+  <data name="HouseholdOwner" xml:space="preserve"><value>账户所有者</value></data>
+  <data name="HouseholdContributor" xml:space="preserve"><value>记账设备</value></data>
+  <data name="HouseholdJoin" xml:space="preserve"><value>加入家庭账本</value></data>
+  <data name="HouseholdDevices" xml:space="preserve"><value>共享设备</value></data>
+  <data name="HouseholdInvite" xml:space="preserve"><value>生成邀请码</value></data>
+  <data name="HouseholdInviteHint" xml:space="preserve"><value>邀请码在 15 分钟内可使用一次。受邀设备可查看账本并添加交易。</value></data>
+  <data name="HouseholdCode" xml:space="preserve"><value>邀请码</value></data>
+  <data name="HouseholdDeviceName" xml:space="preserve"><value>设备名称</value></data>
+  <data name="HouseholdInvalidCode" xml:space="preserve"><value>请检查设备名称，并确认邀请码仍然有效。</value></data>
+  <data name="HouseholdEmpty" xml:space="preserve"><value>暂无受邀设备。</value></data>
+  <data name="HouseholdRevoke" xml:space="preserve"><value>撤销访问权限</value></data>
+  <data name="HouseholdRevokeHint" xml:space="preserve"><value>要撤销“{0}”访问账本的权限吗？</value></data>
+  <data name="HouseholdCopyCode" xml:space="preserve"><value>复制邀请码</value></data>
+  <data name="HouseholdRevoked" xml:space="preserve"><value>此设备对共享账本的访问已结束。</value></data>
+  <data name="HouseholdPassword" xml:space="preserve"><value>更改所有者密码</value></data>
+  <data name="HouseholdPasswordHint" xml:space="preserve"><value>更改密码会退出其他所有者会话，并取消待使用的邀请码。</value></data>
+  <data name="HouseholdCurrentPassword" xml:space="preserve"><value>当前密码</value></data>
+  <data name="HouseholdNewPassword" xml:space="preserve"><value>新密码</value></data>
+  <data name="HouseholdPasswordInvalid" xml:space="preserve"><value>请使用与当前不同且至少 15 个字符的新密码。</value></data>
+  <data name="HouseholdPasswordChanged" xml:space="preserve"><value>已更改所有者密码并结束其他所有者会话。</value></data>
+</root>
